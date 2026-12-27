@@ -1,0 +1,35 @@
+
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Large raw datasets
+dataset/raw/videos/
+dataset/raw/include_metadata/
+
+# Generated landmark sequences
+dataset/processed/
+
+# Model files
+models/*.pkl
+models/*.joblib
+models/*.pt
+models/*.pth
+
+# Temporary files and logs
+*.part
+*.tmp
+*.log
+
+# Editor and OS files
+.vscode/
+.DS_Store
+Thumbs.db

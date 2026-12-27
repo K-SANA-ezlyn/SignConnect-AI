@@ -1,0 +1,944 @@
+video_path,label,dataset_split,archive_key,member_name,file_size_bytes,compressed_size_bytes
+Adjectives/1. loud/MVI_9448.MOV,1. loud,train,Adjectives_1of8.zip,Adjectives/1. loud/MVI_9448.MOV,12178872,11809311
+Adjectives/2. quiet/MVI_5338.MOV,2. quiet,train,Adjectives_1of8.zip,Adjectives/2. quiet/MVI_5338.MOV,9659436,9488148
+Adjectives/2. quiet/MVI_9452.MOV,2. quiet,train,Adjectives_1of8.zip,Adjectives/2. quiet/MVI_9452.MOV,14925800,14487607
+Adjectives/2. quiet/MVI_9371.MOV,2. quiet,train,Adjectives_1of8.zip,Adjectives/2. quiet/MVI_9371.MOV,10397008,10069408
+Adjectives/2. quiet/MVI_5339.MOV,2. quiet,train,Adjectives_1of8.zip,Adjectives/2. quiet/MVI_5339.MOV,11237344,11064501
+Adjectives/1. loud/MVI_5336.MOV,1. loud,train,Adjectives_1of8.zip,Adjectives/1. loud/MVI_5336.MOV,9062596,8898091
+Adjectives/2. quiet/MVI_9538.MOV,2. quiet,train,Adjectives_1of8.zip,Adjectives/2. quiet/MVI_9538.MOV,14756444,14394530
+Adjectives/2. quiet/MVI_9453.MOV,2. quiet,train,Adjectives_1of8.zip,Adjectives/2. quiet/MVI_9453.MOV,13507892,13116610
+Adjectives/3. happy/MVI_9540.MOV,3. happy,train,Adjectives_1of8.zip,Adjectives/3. happy/MVI_9540.MOV,11215996,10860243
+Adjectives/1. loud/MVI_9368.MOV,1. loud,train,Adjectives_1of8.zip,Adjectives/1. loud/MVI_9368.MOV,10100644,9761615
+Adjectives/3. happy/MVI_5185.MOV,3. happy,train,Adjectives_1of8.zip,Adjectives/3. happy/MVI_5185.MOV,17610096,17356315
+Adjectives/3. happy/MVI_9296.MOV,3. happy,train,Adjectives_1of8.zip,Adjectives/3. happy/MVI_9296.MOV,11152836,10825266
+Adjectives/1. loud/MVI_9290.MOV,1. loud,train,Adjectives_1of8.zip,Adjectives/1. loud/MVI_9290.MOV,14436544,14005087
+Adjectives/2. quiet/MVI_9293.MOV,2. quiet,train,Adjectives_1of8.zip,Adjectives/2. quiet/MVI_9293.MOV,11864328,11507764
+Adjectives/2. quiet/MVI_5181.MOV,2. quiet,train,Adjectives_1of8.zip,Adjectives/2. quiet/MVI_5181.MOV,16763940,16546472
+Adjectives/3. happy/MVI_5264.MOV,3. happy,train,Adjectives_1of8.zip,Adjectives/3. happy/MVI_5264.MOV,12253500,12047379
+Adjectives/3. happy/MVI_9455.MOV,3. happy,train,Adjectives_1of8.zip,Adjectives/3. happy/MVI_9455.MOV,11264112,10906321
+Adjectives/2. quiet/MVI_5182.MOV,2. quiet,train,Adjectives_1of8.zip,Adjectives/2. quiet/MVI_5182.MOV,17103764,16903372
+Adjectives/3. happy/MVI_9542.MOV,3. happy,train,Adjectives_1of8.zip,Adjectives/3. happy/MVI_9542.MOV,12873880,12469578
+Adjectives/3. happy/MVI_9375.MOV,3. happy,train,Adjectives_1of8.zip,Adjectives/3. happy/MVI_9375.MOV,8779884,8482579
+Adjectives/1. loud/MVI_9370.MOV,1. loud,train,Adjectives_1of8.zip,Adjectives/1. loud/MVI_9370.MOV,9887232,9552500
+Adjectives/1. loud/MVI_5335.MOV,1. loud,train,Adjectives_1of8.zip,Adjectives/1. loud/MVI_5335.MOV,9890788,9720804
+Adjectives/1. loud/MVI_9450.MOV,1. loud,train,Adjectives_1of8.zip,Adjectives/1. loud/MVI_9450.MOV,10956268,10615618
+Adjectives/2. quiet/MVI_5260.MOV,2. quiet,train,Adjectives_1of8.zip,Adjectives/2. quiet/MVI_5260.MOV,15199796,15001320
+Adjectives/2. quiet/MVI_9451.MOV,2. quiet,train,Adjectives_1of8.zip,Adjectives/2. quiet/MVI_9451.MOV,12805568,12413299
+Adjectives/1. loud/MVI_9449.MOV,1. loud,train,Adjectives_1of8.zip,Adjectives/1. loud/MVI_9449.MOV,10128464,9827017
+Adjectives/1. loud/MVI_9291.MOV,1. loud,train,Adjectives_1of8.zip,Adjectives/1. loud/MVI_9291.MOV,14090016,13676900
+Adjectives/3. happy/MVI_5184.MOV,3. happy,train,Adjectives_1of8.zip,Adjectives/3. happy/MVI_5184.MOV,15589656,15355382
+Adjectives/1. loud/MVI_5337.MOV,1. loud,train,Adjectives_1of8.zip,Adjectives/1. loud/MVI_5337.MOV,10493840,10306492
+Adjectives/1. loud/MVI_5257.MOV,1. loud,train,Adjectives_1of8.zip,Adjectives/1. loud/MVI_5257.MOV,11177664,10976382
+Adjectives/1. loud/MVI_9535.MOV,1. loud,train,Adjectives_1of8.zip,Adjectives/1. loud/MVI_9535.MOV,14742260,14300474
+Adjectives/1. loud/MVI_5179.MOV,1. loud,train,Adjectives_1of8.zip,Adjectives/1. loud/MVI_5179.MOV,14980536,14778027
+Adjectives/3. happy/MVI_5342.MOV,3. happy,train,Adjectives_1of8.zip,Adjectives/3. happy/MVI_5342.MOV,11678420,11487771
+Adjectives/2. quiet/MVI_5261.MOV,2. quiet,train,Adjectives_1of8.zip,Adjectives/2. quiet/MVI_5261.MOV,13899540,13714054
+Adjectives/3. happy/MVI_9454.MOV,3. happy,train,Adjectives_1of8.zip,Adjectives/3. happy/MVI_9454.MOV,9549268,9234158
+Adjectives/3. happy/MVI_9295.MOV,3. happy,train,Adjectives_1of8.zip,Adjectives/3. happy/MVI_9295.MOV,10462608,10116725
+Adjectives/2. quiet/MVI_9294.MOV,2. quiet,train,Adjectives_1of8.zip,Adjectives/2. quiet/MVI_9294.MOV,12600800,12233050
+Adjectives/3. happy/MVI_9541.MOV,3. happy,train,Adjectives_1of8.zip,Adjectives/3. happy/MVI_9541.MOV,12612788,12232615
+Adjectives/3. happy/MVI_5341.MOV,3. happy,train,Adjectives_1of8.zip,Adjectives/3. happy/MVI_5341.MOV,8952348,8778844
+Adjectives/3. happy/MVI_5265.MOV,3. happy,train,Adjectives_1of8.zip,Adjectives/3. happy/MVI_5265.MOV,10278352,10091588
+Adjectives/2. quiet/MVI_5262.MOV,2. quiet,train,Adjectives_1of8.zip,Adjectives/2. quiet/MVI_5262.MOV,14479460,14276554
+Adjectives/3. happy/MVI_9374.MOV,3. happy,train,Adjectives_1of8.zip,Adjectives/3. happy/MVI_9374.MOV,9714504,9426386
+Adjectives/2. quiet/MVI_9373.MOV,2. quiet,train,Adjectives_1of8.zip,Adjectives/2. quiet/MVI_9373.MOV,10180880,9854460
+Adjectives/2. quiet/MVI_9292.MOV,2. quiet,train,Adjectives_1of8.zip,Adjectives/2. quiet/MVI_9292.MOV,11950916,11581304
+Adjectives/3. happy/MVI_5343.MOV,3. happy,train,Adjectives_1of8.zip,Adjectives/3. happy/MVI_5343.MOV,16145312,15908208
+Adjectives/3. happy/MVI_9376.MOV,3. happy,validation,Adjectives_1of8.zip,Adjectives/3. happy/MVI_9376.MOV,7552304,7279202
+Adjectives/2. quiet/MVI_9537.MOV,2. quiet,validation,Adjectives_1of8.zip,Adjectives/2. quiet/MVI_9537.MOV,15560584,15103282
+Adjectives/3. happy/MVI_9456.MOV,3. happy,validation,Adjectives_1of8.zip,Adjectives/3. happy/MVI_9456.MOV,9356140,9050471
+Adjectives/1. loud/MVI_9534.MOV,1. loud,validation,Adjectives_1of8.zip,Adjectives/1. loud/MVI_9534.MOV,12496628,12130457
+Adjectives/1. loud/MVI_5178.MOV,1. loud,validation,Adjectives_1of8.zip,Adjectives/1. loud/MVI_5178.MOV,14287388,14090031
+Adjectives/2. quiet/MVI_5340.MOV,2. quiet,validation,Adjectives_1of8.zip,Adjectives/2. quiet/MVI_5340.MOV,11604724,11436431
+Adjectives/2. quiet/MVI_9539.MOV,2. quiet,test,Adjectives_1of8.zip,Adjectives/2. quiet/MVI_9539.MOV,14585812,14177020
+Adjectives/3. happy/MVI_9297.MOV,3. happy,test,Adjectives_1of8.zip,Adjectives/3. happy/MVI_9297.MOV,10457168,10142066
+Adjectives/1. loud/MVI_9369.MOV,1. loud,test,Adjectives_1of8.zip,Adjectives/1. loud/MVI_9369.MOV,10279216,9928384
+Adjectives/1. loud/MVI_9289.MOV,1. loud,test,Adjectives_1of8.zip,Adjectives/1. loud/MVI_9289.MOV,12174960,11799334
+Adjectives/1. loud/MVI_5258.MOV,1. loud,test,Adjectives_1of8.zip,Adjectives/1. loud/MVI_5258.MOV,16769692,16521577
+Adjectives/1. loud/MVI_9536.MOV,1. loud,test,Adjectives_1of8.zip,Adjectives/1. loud/MVI_9536.MOV,12661860,12264420
+Adjectives/2. quiet/MVI_5180.MOV,2. quiet,test,Adjectives_1of8.zip,Adjectives/2. quiet/MVI_5180.MOV,15063928,14854428
+Adjectives/3. happy/MVI_5263.MOV,3. happy,test,Adjectives_1of8.zip,Adjectives/3. happy/MVI_5263.MOV,11577300,11383376
+Adjectives/1. loud/MVI_5177.MOV,1. loud,test,Adjectives_1of8.zip,Adjectives/1. loud/MVI_5177.MOV,12440256,12257459
+Adjectives/3. happy/MVI_5183.MOV,3. happy,test,Adjectives_1of8.zip,Adjectives/3. happy/MVI_5183.MOV,16016672,15771346
+Adjectives/1. loud/MVI_5259.MOV,1. loud,test,Adjectives_1of8.zip,Adjectives/1. loud/MVI_5259.MOV,13928468,13719589
+Adjectives/2. quiet/MVI_9372.MOV,2. quiet,test,Adjectives_1of8.zip,Adjectives/2. quiet/MVI_9372.MOV,10171728,9836978
+Adjectives/78. long/MVI_5186.MOV,78. long,train,Adjectives_4of8.zip,Adjectives/78. long/MVI_5186.MOV,14083200,13878058
+Adjectives/79. short/MVI_9380.MOV,79. short,train,Adjectives_4of8.zip,Adjectives/79. short/MVI_9380.MOV,11780356,11412181
+Adjectives/79. short/MVI_5270.MOV,79. short,train,Adjectives_4of8.zip,Adjectives/79. short/MVI_5270.MOV,10984112,10807559
+Adjectives/79. short/MVI_9382.MOV,79. short,train,Adjectives_4of8.zip,Adjectives/79. short/MVI_9382.MOV,9978168,9666798
+Adjectives/78. long/MVI_5108.MOV,78. long,train,Adjectives_4of8.zip,Adjectives/78. long/MVI_5108.MOV,17967304,17752484
+Adjectives/78. long/MVI_5266.MOV,78. long,train,Adjectives_4of8.zip,Adjectives/78. long/MVI_5266.MOV,14969388,14760524
+Adjectives/78. long/MVI_5188.MOV,78. long,train,Adjectives_4of8.zip,Adjectives/78. long/MVI_5188.MOV,11107896,10931662
+Adjectives/78. long/MVI_9299.MOV,78. long,train,Adjectives_4of8.zip,Adjectives/78. long/MVI_9299.MOV,10909884,10576830
+Adjectives/79. short/MVI_5112.MOV,79. short,train,Adjectives_4of8.zip,Adjectives/79. short/MVI_5112.MOV,13592584,13409884
+Adjectives/78. long/MVI_5187.MOV,78. long,train,Adjectives_4of8.zip,Adjectives/78. long/MVI_5187.MOV,13027032,12829708
+Adjectives/78. long/MVI_9460.MOV,78. long,train,Adjectives_4of8.zip,Adjectives/78. long/MVI_9460.MOV,11453988,11120917
+Adjectives/79. short/MVI_9221.MOV,79. short,train,Adjectives_4of8.zip,Adjectives/79. short/MVI_9221.MOV,9520240,9211967
+Adjectives/78. long/MVI_9298.MOV,78. long,train,Adjectives_4of8.zip,Adjectives/78. long/MVI_9298.MOV,11626740,11254132
+Adjectives/79. short/MVI_5110.MOV,79. short,train,Adjectives_4of8.zip,Adjectives/79. short/MVI_5110.MOV,13972276,13792326
+Adjectives/79. short/MVI_9381.MOV,79. short,train,Adjectives_4of8.zip,Adjectives/79. short/MVI_9381.MOV,10228416,9927190
+Adjectives/79. short/MVI_9463.MOV,79. short,train,Adjectives_4of8.zip,Adjectives/79. short/MVI_9463.MOV,12246776,11883351
+Adjectives/79. short/MVI_5269.MOV,79. short,train,Adjectives_4of8.zip,Adjectives/79. short/MVI_5269.MOV,11026144,10854754
+Adjectives/79. short/MVI_9301.MOV,79. short,train,Adjectives_4of8.zip,Adjectives/79. short/MVI_9301.MOV,10683092,10329144
+Adjectives/78. long/MVI_9378.MOV,78. long,train,Adjectives_4of8.zip,Adjectives/78. long/MVI_9378.MOV,11328520,10974683
+Adjectives/79. short/MVI_5189.MOV,79. short,train,Adjectives_4of8.zip,Adjectives/79. short/MVI_5189.MOV,12327988,12149602
+Adjectives/78. long/MVI_9217.MOV,78. long,train,Adjectives_4of8.zip,Adjectives/78. long/MVI_9217.MOV,11473012,11110774
+Adjectives/78. long/MVI_9218.MOV,78. long,train,Adjectives_4of8.zip,Adjectives/78. long/MVI_9218.MOV,11598620,11224837
+Adjectives/78. long/MVI_9459.MOV,78. long,train,Adjectives_4of8.zip,Adjectives/78. long/MVI_9459.MOV,11245324,10896716
+Adjectives/79. short/MVI_9461.MOV,79. short,train,Adjectives_4of8.zip,Adjectives/79. short/MVI_9461.MOV,12586388,12206932
+Adjectives/78. long/MVI_5107.MOV,78. long,train,Adjectives_4of8.zip,Adjectives/78. long/MVI_5107.MOV,16103032,15890613
+Adjectives/79. short/MVI_5111.MOV,79. short,train,Adjectives_4of8.zip,Adjectives/79. short/MVI_5111.MOV,15199504,15007640
+Adjectives/78. long/MVI_9458.MOV,78. long,train,Adjectives_4of8.zip,Adjectives/78. long/MVI_9458.MOV,12403668,12039382
+Adjectives/78. long/MVI_5267.MOV,78. long,validation,Adjectives_4of8.zip,Adjectives/78. long/MVI_5267.MOV,13483732,13284872
+Adjectives/79. short/MVI_9302.MOV,79. short,validation,Adjectives_4of8.zip,Adjectives/79. short/MVI_9302.MOV,9541512,9209054
+Adjectives/79. short/MVI_5190.MOV,79. short,validation,Adjectives_4of8.zip,Adjectives/79. short/MVI_5190.MOV,12011776,11832793
+Adjectives/79. short/MVI_9303.MOV,79. short,test,Adjectives_4of8.zip,Adjectives/79. short/MVI_9303.MOV,10743624,10400511
+Adjectives/79. short/MVI_5191.MOV,79. short,test,Adjectives_4of8.zip,Adjectives/79. short/MVI_5191.MOV,13999332,13806583
+Adjectives/78. long/MVI_9379.MOV,78. long,test,Adjectives_4of8.zip,Adjectives/78. long/MVI_9379.MOV,11534736,11174162
+Adjectives/79. short/MVI_9220.MOV,79. short,test,Adjectives_4of8.zip,Adjectives/79. short/MVI_9220.MOV,10945908,10629252
+Adjectives/78. long/MVI_9219.MOV,78. long,test,Adjectives_4of8.zip,Adjectives/78. long/MVI_9219.MOV,11814292,11453730
+Adjectives/78. long/MVI_9300.MOV,78. long,test,Adjectives_4of8.zip,Adjectives/78. long/MVI_9300.MOV,12267196,11902367
+Adjectives/78. long/MVI_5268.MOV,78. long,test,Adjectives_4of8.zip,Adjectives/78. long/MVI_5268.MOV,12995708,12802763
+Adjectives/78. long/MVI_5106.MOV,78. long,test,Adjectives_4of8.zip,Adjectives/78. long/MVI_5106.MOV,15426360,15230261
+Adjectives/78. long/MVI_9377.MOV,78. long,test,Adjectives_4of8.zip,Adjectives/78. long/MVI_9377.MOV,11582968,11231507
+Adjectives/79. short/MVI_5271.MOV,79. short,test,Adjectives_4of8.zip,Adjectives/79. short/MVI_5271.MOV,11276280,11102767
+Adjectives/79. short/MVI_9462.MOV,79. short,test,Adjectives_4of8.zip,Adjectives/79. short/MVI_9462.MOV,11926296,11568293
+Adjectives/79. short/MVI_9222.MOV,79. short,test,Adjectives_4of8.zip,Adjectives/79. short/MVI_9222.MOV,10665344,10328202
+Adjectives/83. big large/MVI_5204.MOV,83. big large,train,Adjectives_5of8.zip,Adjectives/83. big large/MVI_5204.MOV,15174792,14958071
+Adjectives/83. big large/MVI_9317.MOV,83. big large,train,Adjectives_5of8.zip,Adjectives/83. big large/MVI_9317.MOV,10422864,10139936
+Adjectives/83. big large/MVI_5284.MOV,83. big large,train,Adjectives_5of8.zip,Adjectives/83. big large/MVI_5284.MOV,11838164,11648450
+Adjectives/84. small little/MVI_9236.MOV,84. small little,train,Adjectives_5of8.zip,Adjectives/84. small little/MVI_9236.MOV,9528308,9222408
+Adjectives/84. small little/MVI_5287.MOV,84. small little,train,Adjectives_5of8.zip,Adjectives/84. small little/MVI_5287.MOV,11713512,11518610
+Adjectives/83. big large/MVI_9234.MOV,83. big large,train,Adjectives_5of8.zip,Adjectives/83. big large/MVI_9234.MOV,10024584,9727339
+Adjectives/84. small little/MVI_5288.MOV,84. small little,train,Adjectives_5of8.zip,Adjectives/84. small little/MVI_5288.MOV,8133092,7964020
+Adjectives/83. big large/MVI_9318.MOV,83. big large,train,Adjectives_5of8.zip,Adjectives/83. big large/MVI_9318.MOV,10792156,10460479
+Adjectives/83. big large/MVI_5123.MOV,83. big large,train,Adjectives_5of8.zip,Adjectives/83. big large/MVI_5123.MOV,11931868,11747262
+Adjectives/83. big large/MVI_9316.MOV,83. big large,train,Adjectives_5of8.zip,Adjectives/83. big large/MVI_9316.MOV,9569872,9265772
+Adjectives/84. small little/MVI_5286.MOV,84. small little,train,Adjectives_5of8.zip,Adjectives/84. small little/MVI_5286.MOV,11314308,11111958
+Adjectives/83. big large/MVI_5124.MOV,83. big large,train,Adjectives_5of8.zip,Adjectives/83. big large/MVI_5124.MOV,13445240,13249878
+Adjectives/84. small little/MVI_5128.MOV,84. small little,train,Adjectives_5of8.zip,Adjectives/84. small little/MVI_5128.MOV,13638880,13434405
+Adjectives/84. small little/MVI_5126.MOV,84. small little,train,Adjectives_5of8.zip,Adjectives/84. small little/MVI_5126.MOV,18634552,18404621
+Adjectives/83. big large/MVI_9233.MOV,83. big large,train,Adjectives_5of8.zip,Adjectives/83. big large/MVI_9233.MOV,10182384,9853647
+Adjectives/83. big large/MVI_5205.MOV,83. big large,train,Adjectives_5of8.zip,Adjectives/83. big large/MVI_5205.MOV,14241324,14003457
+Adjectives/83. big large/MVI_5285.MOV,83. big large,train,Adjectives_5of8.zip,Adjectives/83. big large/MVI_5285.MOV,11045076,10860472
+Adjectives/84. small little/MVI_9398.MOV,84. small little,train,Adjectives_5of8.zip,Adjectives/84. small little/MVI_9398.MOV,11037904,10702066
+Adjectives/84. small little/MVI_9319.MOV,84. small little,train,Adjectives_5of8.zip,Adjectives/84. small little/MVI_9319.MOV,11126060,10785031
+Adjectives/84. small little/MVI_9479.MOV,84. small little,train,Adjectives_5of8.zip,Adjectives/84. small little/MVI_9479.MOV,11609836,11266281
+Adjectives/84. small little/MVI_9321.MOV,84. small little,train,Adjectives_5of8.zip,Adjectives/84. small little/MVI_9321.MOV,11710716,11415704
+Adjectives/84. small little/MVI_9478.MOV,84. small little,train,Adjectives_5of8.zip,Adjectives/84. small little/MVI_9478.MOV,12026636,11665557
+Adjectives/84. small little/MVI_9400.MOV,84. small little,train,Adjectives_5of8.zip,Adjectives/84. small little/MVI_9400.MOV,11826680,11460321
+Adjectives/84. small little/MVI_9238.MOV,84. small little,train,Adjectives_5of8.zip,Adjectives/84. small little/MVI_9238.MOV,11070260,10774141
+Adjectives/84. small little/MVI_5207.MOV,84. small little,train,Adjectives_5of8.zip,Adjectives/84. small little/MVI_5207.MOV,12300864,12103613
+Adjectives/83. big large/MVI_9477.MOV,83. big large,train,Adjectives_5of8.zip,Adjectives/83. big large/MVI_9477.MOV,12573624,12187057
+Adjectives/83. big large/MVI_9476.MOV,83. big large,train,Adjectives_5of8.zip,Adjectives/83. big large/MVI_9476.MOV,12093528,11736571
+Adjectives/83. big large/MVI_9235.MOV,83. big large,train,Adjectives_5of8.zip,Adjectives/83. big large/MVI_9235.MOV,9837792,9536686
+Adjectives/83. big large/MVI_9394.MOV,83. big large,train,Adjectives_5of8.zip,Adjectives/83. big large/MVI_9394.MOV,12673904,12305224
+Adjectives/84. small little/MVI_9480.MOV,84. small little,train,Adjectives_5of8.zip,Adjectives/84. small little/MVI_9480.MOV,12378964,12003953
+Adjectives/84. small little/MVI_9237.MOV,84. small little,validation,Adjectives_5of8.zip,Adjectives/84. small little/MVI_9237.MOV,11174456,10866984
+Adjectives/84. small little/MVI_5208.MOV,84. small little,validation,Adjectives_5of8.zip,Adjectives/84. small little/MVI_5208.MOV,12405752,12206637
+Adjectives/83. big large/MVI_5125.MOV,83. big large,validation,Adjectives_5of8.zip,Adjectives/83. big large/MVI_5125.MOV,15696912,15479332
+Adjectives/83. big large/MVI_9396.MOV,83. big large,validation,Adjectives_5of8.zip,Adjectives/83. big large/MVI_9396.MOV,12131552,11779662
+Adjectives/84. small little/MVI_9320.MOV,84. small little,test,Adjectives_5of8.zip,Adjectives/84. small little/MVI_9320.MOV,11368224,11030387
+Adjectives/84. small little/MVI_5127.MOV,84. small little,test,Adjectives_5of8.zip,Adjectives/84. small little/MVI_5127.MOV,17885908,17658309
+Adjectives/83. big large/MVI_5283.MOV,83. big large,test,Adjectives_5of8.zip,Adjectives/83. big large/MVI_5283.MOV,12352772,12162162
+Adjectives/83. big large/MVI_9475.MOV,83. big large,test,Adjectives_5of8.zip,Adjectives/83. big large/MVI_9475.MOV,12068412,11707753
+Adjectives/83. big large/MVI_5203.MOV,83. big large,test,Adjectives_5of8.zip,Adjectives/83. big large/MVI_5203.MOV,14155972,13930334
+Adjectives/84. small little/MVI_5206.MOV,84. small little,test,Adjectives_5of8.zip,Adjectives/84. small little/MVI_5206.MOV,11620300,11443401
+Adjectives/83. big large/MVI_9395.MOV,83. big large,test,Adjectives_5of8.zip,Adjectives/83. big large/MVI_9395.MOV,12314816,11952515
+Adjectives/84. small little/MVI_9397.MOV,84. small little,test,Adjectives_5of8.zip,Adjectives/84. small little/MVI_9397.MOV,11258896,10917740
+Adjectives/91. new/MVI_9502.MOV,91. new,train,Adjectives_6of8.zip,Adjectives/91. new/MVI_9502.MOV,11601728,11309439
+Adjectives/91. new/MVI_9421.MOV,91. new,train,Adjectives_6of8.zip,Adjectives/91. new/MVI_9421.MOV,14157164,13732966
+Adjectives/87. hot/MVI_5136.MOV,87. hot,train,Adjectives_6of8.zip,Adjectives/87. hot/MVI_5136.MOV,15600320,15390263
+Adjectives/91. new/MVI_5309.MOV,91. new,train,Adjectives_6of8.zip,Adjectives/91. new/MVI_5309.MOV,9905452,9721169
+Adjectives/87. hot/MVI_9409.MOV,87. hot,train,Adjectives_6of8.zip,Adjectives/87. hot/MVI_9409.MOV,14591444,14184367
+Adjectives/87. hot/MVI_9328.MOV,87. hot,train,Adjectives_6of8.zip,Adjectives/87. hot/MVI_9328.MOV,11225896,10885587
+Adjectives/87. hot/MVI_5217.MOV,87. hot,train,Adjectives_6of8.zip,Adjectives/87. hot/MVI_5217.MOV,14223312,13954164
+Adjectives/91. new/MVI_9500.MOV,91. new,train,Adjectives_6of8.zip,Adjectives/91. new/MVI_9500.MOV,12528240,12158601
+Adjectives/91. new/MVI_5231.MOV,91. new,train,Adjectives_6of8.zip,Adjectives/91. new/MVI_5231.MOV,13433520,13234424
+Adjectives/87. hot/MVI_5295.MOV,87. hot,train,Adjectives_6of8.zip,Adjectives/87. hot/MVI_5295.MOV,12302924,12099899
+Adjectives/91. new/MVI_5229.MOV,91. new,train,Adjectives_6of8.zip,Adjectives/91. new/MVI_5229.MOV,11498232,11318377
+Adjectives/91. new/MVI_9260.MOV,91. new,train,Adjectives_6of8.zip,Adjectives/91. new/MVI_9260.MOV,10653200,10305084
+Adjectives/87. hot/MVI_5296.MOV,87. hot,train,Adjectives_6of8.zip,Adjectives/87. hot/MVI_5296.MOV,12270304,12080357
+Adjectives/91. new/MVI_9422.MOV,91. new,train,Adjectives_6of8.zip,Adjectives/91. new/MVI_9422.MOV,10256932,9921627
+Adjectives/91. new/MVI_9341.MOV,91. new,train,Adjectives_6of8.zip,Adjectives/91. new/MVI_9341.MOV,10495108,10148432
+Adjectives/91. new/MVI_9342.MOV,91. new,train,Adjectives_6of8.zip,Adjectives/91. new/MVI_9342.MOV,10046080,9701389
+Adjectives/91. new/MVI_9259.MOV,91. new,train,Adjectives_6of8.zip,Adjectives/91. new/MVI_9259.MOV,9920896,9588138
+Adjectives/91. new/MVI_5308.MOV,91. new,train,Adjectives_6of8.zip,Adjectives/91. new/MVI_5308.MOV,8943340,8784363
+Adjectives/91. new/MVI_5148.MOV,91. new,train,Adjectives_6of8.zip,Adjectives/91. new/MVI_5148.MOV,12424004,12247871
+Adjectives/87. hot/MVI_9249.MOV,87. hot,train,Adjectives_6of8.zip,Adjectives/87. hot/MVI_9249.MOV,10181808,9847975
+Adjectives/87. hot/MVI_5137.MOV,87. hot,train,Adjectives_6of8.zip,Adjectives/87. hot/MVI_5137.MOV,12237212,12048587
+Adjectives/87. hot/MVI_9488.MOV,87. hot,train,Adjectives_6of8.zip,Adjectives/87. hot/MVI_9488.MOV,14430032,13994377
+Adjectives/87. hot/MVI_5218.MOV,87. hot,train,Adjectives_6of8.zip,Adjectives/87. hot/MVI_5218.MOV,14245872,14014752
+Adjectives/87. hot/MVI_5138.MOV,87. hot,train,Adjectives_6of8.zip,Adjectives/87. hot/MVI_5138.MOV,10810080,10615773
+Adjectives/87. hot/MVI_9330.MOV,87. hot,train,Adjectives_6of8.zip,Adjectives/87. hot/MVI_9330.MOV,10791704,10494424
+Adjectives/87. hot/MVI_5297.MOV,87. hot,train,Adjectives_6of8.zip,Adjectives/87. hot/MVI_5297.MOV,11985748,11802571
+Adjectives/91. new/MVI_5151.MOV,91. new,train,Adjectives_6of8.zip,Adjectives/91. new/MVI_5151.MOV,12835640,12642085
+Adjectives/87. hot/MVI_9247.MOV,87. hot,train,Adjectives_6of8.zip,Adjectives/87. hot/MVI_9247.MOV,11745508,11370455
+Adjectives/91. new/MVI_5307.MOV,91. new,train,Adjectives_6of8.zip,Adjectives/91. new/MVI_5307.MOV,8488296,8318724
+Adjectives/91. new/MVI_9340.MOV,91. new,train,Adjectives_6of8.zip,Adjectives/91. new/MVI_9340.MOV,10623348,10279367
+Adjectives/87. hot/MVI_9410.MOV,87. hot,validation,Adjectives_6of8.zip,Adjectives/87. hot/MVI_9410.MOV,12409156,12044184
+Adjectives/91. new/MVI_9261.MOV,91. new,validation,Adjectives_6of8.zip,Adjectives/91. new/MVI_9261.MOV,10750968,10448307
+Adjectives/91. new/MVI_9423.MOV,91. new,validation,Adjectives_6of8.zip,Adjectives/91. new/MVI_9423.MOV,10896452,10558994
+Adjectives/87. hot/MVI_9248.MOV,87. hot,test,Adjectives_6of8.zip,Adjectives/87. hot/MVI_9248.MOV,10109936,9762959
+Adjectives/87. hot/MVI_9489.MOV,87. hot,test,Adjectives_6of8.zip,Adjectives/87. hot/MVI_9489.MOV,13790348,13391917
+Adjectives/87. hot/MVI_9487.MOV,87. hot,test,Adjectives_6of8.zip,Adjectives/87. hot/MVI_9487.MOV,14024952,13597399
+Adjectives/87. hot/MVI_9408.MOV,87. hot,test,Adjectives_6of8.zip,Adjectives/87. hot/MVI_9408.MOV,13897348,13504830
+Adjectives/91. new/MVI_5230.MOV,91. new,test,Adjectives_6of8.zip,Adjectives/91. new/MVI_5230.MOV,12327340,12147224
+Adjectives/87. hot/MVI_5216.MOV,87. hot,test,Adjectives_6of8.zip,Adjectives/87. hot/MVI_5216.MOV,12139164,11917390
+Adjectives/91. new/MVI_5150.MOV,91. new,test,Adjectives_6of8.zip,Adjectives/91. new/MVI_5150.MOV,13982548,13792018
+Adjectives/91. new/MVI_9501.MOV,91. new,test,Adjectives_6of8.zip,Adjectives/91. new/MVI_9501.MOV,10991380,10644526
+Adjectives/87. hot/MVI_9329.MOV,87. hot,test,Adjectives_6of8.zip,Adjectives/87. hot/MVI_9329.MOV,11468164,11122646
+Adjectives/94. good/MVI_5240.MOV,94. good,train,Adjectives_7of8.zip,Adjectives/94. good/MVI_5240.MOV,14353620,14164016
+Adjectives/94. good/MVI_9432.MOV,94. good,train,Adjectives_7of8.zip,Adjectives/94. good/MVI_9432.MOV,13314604,12922136
+Adjectives/94. good/MVI_9349.MOV,94. good,train,Adjectives_7of8.zip,Adjectives/94. good/MVI_9349.MOV,8843740,8572264
+Adjectives/94. good/MVI_9431.MOV,94. good,train,Adjectives_7of8.zip,Adjectives/94. good/MVI_9431.MOV,13176100,12788337
+Adjectives/94. good/MVI_9512.MOV,94. good,train,Adjectives_7of8.zip,Adjectives/94. good/MVI_9512.MOV,11127660,10786075
+Adjectives/94. good/MVI_9511.MOV,94. good,train,Adjectives_7of8.zip,Adjectives/94. good/MVI_9511.MOV,12430532,12072633
+Adjectives/94. good/MVI_5238.MOV,94. good,train,Adjectives_7of8.zip,Adjectives/94. good/MVI_5238.MOV,10507940,10346998
+Adjectives/94. good/MVI_9269.MOV,94. good,train,Adjectives_7of8.zip,Adjectives/94. good/MVI_9269.MOV,10641712,10317234
+Adjectives/94. good/MVI_5318.MOV,94. good,train,Adjectives_7of8.zip,Adjectives/94. good/MVI_5318.MOV,9549556,9394836
+Adjectives/94. good/MVI_5316.MOV,94. good,train,Adjectives_7of8.zip,Adjectives/94. good/MVI_5316.MOV,9976860,9808450
+Adjectives/94. good/MVI_9270.MOV,94. good,train,Adjectives_7of8.zip,Adjectives/94. good/MVI_9270.MOV,10219348,9872678
+Adjectives/94. good/MVI_9510.MOV,94. good,train,Adjectives_7of8.zip,Adjectives/94. good/MVI_9510.MOV,13851764,13462267
+Adjectives/94. good/MVI_5317.MOV,94. good,train,Adjectives_7of8.zip,Adjectives/94. good/MVI_5317.MOV,10616772,10453763
+Adjectives/94. good/MVI_5160.MOV,94. good,train,Adjectives_7of8.zip,Adjectives/94. good/MVI_5160.MOV,13859656,13652120
+Adjectives/94. good/MVI_9351.MOV,94. good,train,Adjectives_7of8.zip,Adjectives/94. good/MVI_9351.MOV,10769344,10497569
+Adjectives/94. good/MVI_9268.MOV,94. good,train,Adjectives_7of8.zip,Adjectives/94. good/MVI_9268.MOV,10209536,9965802
+Adjectives/94. good/MVI_5159.MOV,94. good,validation,Adjectives_7of8.zip,Adjectives/94. good/MVI_5159.MOV,14122932,13914998
+Adjectives/94. good/MVI_9350.MOV,94. good,validation,Adjectives_7of8.zip,Adjectives/94. good/MVI_9350.MOV,9657984,9338068
+Adjectives/94. good/MVI_9430.MOV,94. good,test,Adjectives_7of8.zip,Adjectives/94. good/MVI_9430.MOV,15230296,14775100
+Adjectives/94. good/MVI_5158.MOV,94. good,test,Adjectives_7of8.zip,Adjectives/94. good/MVI_5158.MOV,16467128,16244538
+Adjectives/94. good/MVI_5239.MOV,94. good,test,Adjectives_7of8.zip,Adjectives/94. good/MVI_5239.MOV,12036056,11866626
+Adjectives/97. dry/MVI_5328.MOV,97. dry,train,Adjectives_8of8.zip,Adjectives/97. dry/MVI_5328.MOV,11899952,11723668
+Adjectives/97. dry/MVI_9523.MOV,97. dry,train,Adjectives_8of8.zip,Adjectives/97. dry/MVI_9523.MOV,14722544,14348956
+Adjectives/97. dry/MVI_5167.MOV,97. dry,train,Adjectives_8of8.zip,Adjectives/97. dry/MVI_5167.MOV,15185340,14987805
+Adjectives/97. dry/MVI_9521.MOV,97. dry,train,Adjectives_8of8.zip,Adjectives/97. dry/MVI_9521.MOV,14033128,13626994
+Adjectives/97. dry/MVI_9279.MOV,97. dry,train,Adjectives_8of8.zip,Adjectives/97. dry/MVI_9279.MOV,12633168,12256543
+Adjectives/97. dry/MVI_5168.MOV,97. dry,train,Adjectives_8of8.zip,Adjectives/97. dry/MVI_5168.MOV,17854640,17614607
+Adjectives/97. dry/MVI_5250.MOV,97. dry,train,Adjectives_8of8.zip,Adjectives/97. dry/MVI_5250.MOV,14613040,14404831
+Adjectives/97. dry/MVI_5169.MOV,97. dry,train,Adjectives_8of8.zip,Adjectives/97. dry/MVI_5169.MOV,18226296,18004625
+Adjectives/97. dry/MVI_9439.MOV,97. dry,train,Adjectives_8of8.zip,Adjectives/97. dry/MVI_9439.MOV,13888504,13491447
+Adjectives/97. dry/MVI_5326.MOV,97. dry,train,Adjectives_8of8.zip,Adjectives/97. dry/MVI_5326.MOV,13159996,12969605
+Adjectives/97. dry/MVI_9277.MOV,97. dry,train,Adjectives_8of8.zip,Adjectives/97. dry/MVI_9277.MOV,12422192,12066060
+Adjectives/97. dry/MVI_9278.MOV,97. dry,train,Adjectives_8of8.zip,Adjectives/97. dry/MVI_9278.MOV,14167608,13773477
+Adjectives/97. dry/MVI_9441.MOV,97. dry,train,Adjectives_8of8.zip,Adjectives/97. dry/MVI_9441.MOV,12360180,12027197
+Adjectives/97. dry/MVI_5327.MOV,97. dry,train,Adjectives_8of8.zip,Adjectives/97. dry/MVI_5327.MOV,12446620,12257382
+Adjectives/97. dry/MVI_9440.MOV,97. dry,train,Adjectives_8of8.zip,Adjectives/97. dry/MVI_9440.MOV,12586820,12228744
+Adjectives/97. dry/MVI_5249.MOV,97. dry,train,Adjectives_8of8.zip,Adjectives/97. dry/MVI_5249.MOV,14646824,14421894
+Adjectives/97. dry/MVI_9360.MOV,97. dry,train,Adjectives_8of8.zip,Adjectives/97. dry/MVI_9360.MOV,11487656,11121360
+Adjectives/97. dry/MVI_9359.MOV,97. dry,train,Adjectives_8of8.zip,Adjectives/97. dry/MVI_9359.MOV,11961904,11611453
+Adjectives/97. dry/MVI_9522.MOV,97. dry,train,Adjectives_8of8.zip,Adjectives/97. dry/MVI_9522.MOV,14214008,13808386
+Adjectives/97. dry/MVI_9361.MOV,97. dry,validation,Adjectives_8of8.zip,Adjectives/97. dry/MVI_9361.MOV,11383528,11025499
+Adjectives/97. dry/MVI_5248.MOV,97. dry,validation,Adjectives_8of8.zip,Adjectives/97. dry/MVI_5248.MOV,12572500,12368931
+Animals/1. Dog/MVI_3060.MOV,1. Dog,train,Animals_1of2.zip,Animals/1. Dog/MVI_3060.MOV,18564928,18323697
+Animals/1. Dog/MVI_3030.MOV,1. Dog,train,Animals_1of2.zip,Animals/1. Dog/MVI_3030.MOV,22928692,22692039
+Animals/5. Cow/MVI_3047.MOV,5. Cow,train,Animals_1of2.zip,Animals/5. Cow/MVI_3047.MOV,24418028,24179464
+Animals/5. Cow/MVI_2992.MOV,5. Cow,train,Animals_1of2.zip,Animals/5. Cow/MVI_2992.MOV,20530416,20304590
+Animals/4. Bird/MVI_4155.MOV,4. Bird,train,Animals_1of2.zip,Animals/4. Bird/MVI_4155.MOV,13552936,13373179
+Animals/5. Cow/MVI_2990.MOV,5. Cow,train,Animals_1of2.zip,Animals/5. Cow/MVI_2990.MOV,16150080,15949749
+Animals/4. Bird/MVI_8568.MP4,4. Bird,train,Animals_1of2.zip,Animals/4. Bird/MVI_8568.MP4,11724409,11635482
+Animals/4. Bird/MVI_3013.MOV,4. Bird,train,Animals_1of2.zip,Animals/4. Bird/MVI_3013.MOV,17887032,17691939
+Animals/4. Bird/MVI_2987.MOV,4. Bird,train,Animals_1of2.zip,Animals/4. Bird/MVI_2987.MOV,17166936,16935074
+Animals/1. Dog/MVI_2979.MOV,1. Dog,train,Animals_1of2.zip,Animals/1. Dog/MVI_2979.MOV,17236472,17005072
+Animals/5. Cow/MVI_4160.MOV,5. Cow,train,Animals_1of2.zip,Animals/5. Cow/MVI_4160.MOV,12661540,12479526
+Animals/4. Bird/MVI_3096.MOV,4. Bird,train,Animals_1of2.zip,Animals/4. Bird/MVI_3096.MOV,19613560,19408733
+Animals/4. Bird/MVI_2989.MOV,4. Bird,train,Animals_1of2.zip,Animals/4. Bird/MVI_2989.MOV,14088528,13912249
+Animals/5. Cow/MVI_2991.MOV,5. Cow,train,Animals_1of2.zip,Animals/5. Cow/MVI_2991.MOV,14223704,14023292
+Animals/5. Cow/MVI_3097.MOV,5. Cow,train,Animals_1of2.zip,Animals/5. Cow/MVI_3097.MOV,17205208,17006263
+Animals/4. Bird/MVI_3095.MOV,4. Bird,train,Animals_1of2.zip,Animals/4. Bird/MVI_3095.MOV,18201568,17992377
+Animals/1. Dog/MVI_3061.MOV,1. Dog,train,Animals_1of2.zip,Animals/1. Dog/MVI_3061.MOV,18147568,17938911
+Animals/5. Cow/MVI_3017.MOV,5. Cow,train,Animals_1of2.zip,Animals/5. Cow/MVI_3017.MOV,20104224,19873475
+Animals/4. Bird/MVI_3070.MOV,4. Bird,train,Animals_1of2.zip,Animals/4. Bird/MVI_3070.MOV,18205072,17978501
+Animals/5. Cow/MVI_3099.MOV,5. Cow,train,Animals_1of2.zip,Animals/5. Cow/MVI_3099.MOV,16937500,16749706
+Animals/1. Dog/MVI_3003.MOV,1. Dog,train,Animals_1of2.zip,Animals/1. Dog/MVI_3003.MOV,20936588,20673656
+Animals/1. Dog/MVI_3059.MOV,1. Dog,train,Animals_1of2.zip,Animals/1. Dog/MVI_3059.MOV,16280992,16055064
+Animals/4. Bird/MVI_3094.MOV,4. Bird,train,Animals_1of2.zip,Animals/4. Bird/MVI_3094.MOV,21926512,21703127
+Animals/5. Cow/MVI_3074.MOV,5. Cow,train,Animals_1of2.zip,Animals/5. Cow/MVI_3074.MOV,18401416,18158345
+Animals/4. Bird/MVI_3038.MOV,4. Bird,train,Animals_1of2.zip,Animals/4. Bird/MVI_3038.MOV,20870328,20616359
+Animals/1. Dog/MVI_4148.MOV,1. Dog,train,Animals_1of2.zip,Animals/1. Dog/MVI_4148.MOV,15269588,15072084
+Animals/4. Bird/MVI_8567.MP4,4. Bird,train,Animals_1of2.zip,Animals/4. Bird/MVI_8567.MP4,11363523,11274834
+Animals/1. Dog/MVI_3028.MOV,1. Dog,train,Animals_1of2.zip,Animals/1. Dog/MVI_3028.MOV,20347588,20134554
+Animals/1. Dog/MVI_4146.MOV,1. Dog,train,Animals_1of2.zip,Animals/1. Dog/MVI_4146.MOV,15155448,14958535
+Animals/4. Bird/MVI_3037.MOV,4. Bird,train,Animals_1of2.zip,Animals/4. Bird/MVI_3037.MOV,19048272,18783650
+Animals/1. Dog/MVI_3002.MOV,1. Dog,train,Animals_1of2.zip,Animals/1. Dog/MVI_3002.MOV,19912384,19637054
+Animals/5. Cow/MVI_3075.MOV,5. Cow,train,Animals_1of2.zip,Animals/5. Cow/MVI_3075.MOV,18451872,18243066
+Animals/4. Bird/MVI_3012.MOV,4. Bird,train,Animals_1of2.zip,Animals/4. Bird/MVI_3012.MOV,18318808,18117480
+Animals/1. Dog/MVI_3004.MOV,1. Dog,train,Animals_1of2.zip,Animals/1. Dog/MVI_3004.MOV,19492596,19237637
+Animals/1. Dog/MVI_3085.MOV,1. Dog,train,Animals_1of2.zip,Animals/1. Dog/MVI_3085.MOV,19524148,19327231
+Animals/5. Cow/MVI_3015.MOV,5. Cow,train,Animals_1of2.zip,Animals/5. Cow/MVI_3015.MOV,22151844,21848150
+Animals/4. Bird/MVI_3072.MOV,4. Bird,train,Animals_1of2.zip,Animals/4. Bird/MVI_3072.MOV,20381436,20140054
+Animals/4. Bird/MVI_4157.MOV,4. Bird,train,Animals_1of2.zip,Animals/4. Bird/MVI_4157.MOV,11896820,11728863
+Animals/5. Cow/MVI_8569.MP4,5. Cow,train,Animals_1of2.zip,Animals/5. Cow/MVI_8569.MP4,12294301,12205245
+Animals/4. Bird/MVI_3071.MOV,4. Bird,train,Animals_1of2.zip,Animals/4. Bird/MVI_3071.MOV,18617672,18384433
+Animals/5. Cow/MVI_8570.MP4,5. Cow,train,Animals_1of2.zip,Animals/5. Cow/MVI_8570.MP4,11505088,11416234
+Animals/5. Cow/MVI_3049.MOV,5. Cow,train,Animals_1of2.zip,Animals/5. Cow/MVI_3049.MOV,22303052,22080642
+Animals/4. Bird/MVI_3040.MOV,4. Bird,train,Animals_1of2.zip,Animals/4. Bird/MVI_3040.MOV,19263100,19047349
+Animals/5. Cow/MVI_3098.MOV,5. Cow,train,Animals_1of2.zip,Animals/5. Cow/MVI_3098.MOV,17420568,17210625
+Animals/5. Cow/MVI_3046.MOV,5. Cow,train,Animals_1of2.zip,Animals/5. Cow/MVI_3046.MOV,17377272,17131261
+Animals/4. Bird/MVI_4156.MOV,4. Bird,validation,Animals_1of2.zip,Animals/4. Bird/MVI_4156.MOV,14733720,14560141
+Animals/1. Dog/MVI_8561.MP4,1. Dog,validation,Animals_1of2.zip,Animals/1. Dog/MVI_8561.MP4,10321431,10232091
+Animals/5. Cow/MVI_4159.MOV,5. Cow,validation,Animals_1of2.zip,Animals/5. Cow/MVI_4159.MOV,11029172,10864231
+Animals/4. Bird/MVI_3011.MOV,4. Bird,validation,Animals_1of2.zip,Animals/4. Bird/MVI_3011.MOV,15660612,15425518
+Animals/5. Cow/MVI_4158.MOV,5. Cow,validation,Animals_1of2.zip,Animals/5. Cow/MVI_4158.MOV,12797920,12610557
+Animals/5. Cow/MVI_3048.MOV,5. Cow,test,Animals_1of2.zip,Animals/5. Cow/MVI_3048.MOV,27347052,27065116
+Animals/1. Dog/MVI_8560.MP4,1. Dog,test,Animals_1of2.zip,Animals/1. Dog/MVI_8560.MP4,12705187,12615457
+Animals/1. Dog/MVI_3029.MOV,1. Dog,test,Animals_1of2.zip,Animals/1. Dog/MVI_3029.MOV,21472412,21221048
+Animals/5. Cow/MVI_3073.MOV,5. Cow,test,Animals_1of2.zip,Animals/5. Cow/MVI_3073.MOV,19173460,18907655
+Animals/1. Dog/MVI_4147.MOV,1. Dog,test,Animals_1of2.zip,Animals/1. Dog/MVI_4147.MOV,14570572,14393070
+Animals/4. Bird/MVI_2988.MOV,4. Bird,test,Animals_1of2.zip,Animals/4. Bird/MVI_2988.MOV,18722456,18509712
+Animals/5. Cow/MVI_3016.MOV,5. Cow,test,Animals_1of2.zip,Animals/5. Cow/MVI_3016.MOV,22577504,22343226
+Animals/1. Dog/MVI_3086.MOV,1. Dog,test,Animals_1of2.zip,Animals/1. Dog/MVI_3086.MOV,18982712,18786561
+Animals/1. Dog/MVI_2978.MOV,1. Dog,test,Animals_1of2.zip,Animals/1. Dog/MVI_2978.MOV,26820164,26510925
+Animals/1. Dog/MVI_3087.MOV,1. Dog,test,Animals_1of2.zip,Animals/1. Dog/MVI_3087.MOV,17122628,16883254
+Animals/1. Dog/MVI_2980.MOV,1. Dog,test,Animals_1of2.zip,Animals/1. Dog/MVI_2980.MOV,20216044,20008107
+Clothes/37. Hat/MVI_3985.MOV,37. Hat,train,Clothes_1of2.zip,Clothes/37. Hat/MVI_3985.MOV,12484864,12293908
+Clothes/37. Hat/MVI_3986.MOV,37. Hat,train,Clothes_1of2.zip,Clothes/37. Hat/MVI_3986.MOV,22319200,22048079
+Clothes/37. Hat/MVI_5008.MOV,37. Hat,train,Clothes_1of2.zip,Clothes/37. Hat/MVI_5008.MOV,10948636,10566637
+Clothes/37. Hat/MVI_3688.MOV,37. Hat,train,Clothes_1of2.zip,Clothes/37. Hat/MVI_3688.MOV,15479948,15266214
+Clothes/37. Hat/MVI_4867.MOV,37. Hat,train,Clothes_1of2.zip,Clothes/37. Hat/MVI_4867.MOV,14867612,14415314
+Clothes/37. Hat/MVI_3691.MOV,37. Hat,train,Clothes_1of2.zip,Clothes/37. Hat/MVI_3691.MOV,26328708,26021212
+Clothes/37. Hat/MVI_5154.MOV,37. Hat,train,Clothes_1of2.zip,Clothes/37. Hat/MVI_5154.MOV,13640160,13208811
+Clothes/37. Hat/MVI_5006.MOV,37. Hat,train,Clothes_1of2.zip,Clothes/37. Hat/MVI_5006.MOV,13130584,12710988
+Clothes/37. Hat/MVI_4866.MOV,37. Hat,train,Clothes_1of2.zip,Clothes/37. Hat/MVI_4866.MOV,12694936,12264409
+Clothes/37. Hat/MVI_3690.MOV,37. Hat,train,Clothes_1of2.zip,Clothes/37. Hat/MVI_3690.MOV,12808004,12620388
+Clothes/37. Hat/MVI_5007.MOV,37. Hat,train,Clothes_1of2.zip,Clothes/37. Hat/MVI_5007.MOV,10954580,10586026
+Clothes/37. Hat/MVI_4197.MOV,37. Hat,train,Clothes_1of2.zip,Clothes/37. Hat/MVI_4197.MOV,11420424,11248377
+Clothes/37. Hat/MVI_3835.MOV,37. Hat,train,Clothes_1of2.zip,Clothes/37. Hat/MVI_3835.MOV,15506444,15315309
+Clothes/37. Hat/MVI_3837.MOV,37. Hat,validation,Clothes_1of2.zip,Clothes/37. Hat/MVI_3837.MOV,8498240,8354798
+Clothes/37. Hat/MVI_4865.MOV,37. Hat,test,Clothes_1of2.zip,Clothes/37. Hat/MVI_4865.MOV,17549916,17010890
+Clothes/37. Hat/MVI_8600.MP4,37. Hat,test,Clothes_1of2.zip,Clothes/37. Hat/MVI_8600.MP4,7992227,7904077
+Clothes/37. Hat/MVI_3836.MOV,37. Hat,test,Clothes_1of2.zip,Clothes/37. Hat/MVI_3836.MOV,9393292,9240662
+Clothes/37. Hat/MVI_5156.MOV,37. Hat,test,Clothes_1of2.zip,Clothes/37. Hat/MVI_5156.MOV,11583440,11204735
+Clothes/37. Hat/MVI_5155.MOV,37. Hat,test,Clothes_1of2.zip,Clothes/37. Hat/MVI_5155.MOV,13910104,13479618
+Clothes/37. Hat/MVI_3984.MOV,37. Hat,test,Clothes_1of2.zip,Clothes/37. Hat/MVI_3984.MOV,11915828,11703656
+Clothes/44. Shoes/MVI_3711.MOV,44. Shoes,train,Clothes_2of2.zip,Clothes/44. Shoes/MVI_3711.MOV,15430168,15198373
+Clothes/42. T-Shirt/MVI_4003.MOV,42. T-Shirt,train,Clothes_2of2.zip,Clothes/42. T-Shirt/MVI_4003.MOV,18550956,18297637
+Clothes/44. Shoes/MVI_4204.MOV,44. Shoes,train,Clothes_2of2.zip,Clothes/44. Shoes/MVI_4204.MOV,12161444,11989217
+Clothes/42. T-Shirt/MVI_3850.MOV,42. T-Shirt,train,Clothes_2of2.zip,Clothes/42. T-Shirt/MVI_3850.MOV,23458672,23202304
+Clothes/44. Shoes/MVI_4009.MOV,44. Shoes,train,Clothes_2of2.zip,Clothes/44. Shoes/MVI_4009.MOV,14779364,14585969
+Clothes/42. T-Shirt/MVI_5022.MOV,42. T-Shirt,train,Clothes_2of2.zip,Clothes/42. T-Shirt/MVI_5022.MOV,16749044,16215681
+Clothes/42. T-Shirt/MVI_4002.MOV,42. T-Shirt,train,Clothes_2of2.zip,Clothes/42. T-Shirt/MVI_4002.MOV,20060776,19765134
+Clothes/42. T-Shirt/MVI_5021.MOV,42. T-Shirt,train,Clothes_2of2.zip,Clothes/42. T-Shirt/MVI_5021.MOV,14086740,13627137
+Clothes/44. Shoes/MVI_4888.MOV,44. Shoes,train,Clothes_2of2.zip,Clothes/44. Shoes/MVI_4888.MOV,18111064,17569253
+Clothes/44. Shoes/MVI_4887.MOV,44. Shoes,train,Clothes_2of2.zip,Clothes/44. Shoes/MVI_4887.MOV,18838388,18274500
+Clothes/42. T-Shirt/MVI_3851.MOV,42. T-Shirt,train,Clothes_2of2.zip,Clothes/42. T-Shirt/MVI_3851.MOV,19457536,19236564
+Clothes/44. Shoes/MVI_3857.MOV,44. Shoes,train,Clothes_2of2.zip,Clothes/44. Shoes/MVI_3857.MOV,20436408,20181103
+Clothes/42. T-Shirt/MVI_8606.MP4,42. T-Shirt,train,Clothes_2of2.zip,Clothes/42. T-Shirt/MVI_8606.MP4,11761180,11672185
+Clothes/42. T-Shirt/MVI_5169.MOV,42. T-Shirt,train,Clothes_2of2.zip,Clothes/42. T-Shirt/MVI_5169.MOV,13764292,13328935
+Clothes/44. Shoes/MVI_5175.MOV,44. Shoes,train,Clothes_2of2.zip,Clothes/44. Shoes/MVI_5175.MOV,13635352,13188086
+Clothes/44. Shoes/MVI_3710.MOV,44. Shoes,train,Clothes_2of2.zip,Clothes/44. Shoes/MVI_3710.MOV,14518932,14304377
+Clothes/44. Shoes/MVI_5177.MOV,44. Shoes,train,Clothes_2of2.zip,Clothes/44. Shoes/MVI_5177.MOV,13683996,13260553
+Clothes/42. T-Shirt/MVI_4881.MOV,42. T-Shirt,train,Clothes_2of2.zip,Clothes/42. T-Shirt/MVI_4881.MOV,17449760,16928348
+Clothes/44. Shoes/MVI_5028.MOV,44. Shoes,train,Clothes_2of2.zip,Clothes/44. Shoes/MVI_5028.MOV,14097912,13624917
+Clothes/42. T-Shirt/MVI_4882.MOV,42. T-Shirt,train,Clothes_2of2.zip,Clothes/42. T-Shirt/MVI_4882.MOV,17787880,17254906
+Clothes/44. Shoes/MVI_8608.MP4,44. Shoes,train,Clothes_2of2.zip,Clothes/44. Shoes/MVI_8608.MP4,9888325,9799859
+Clothes/42. T-Shirt/MVI_4202.MOV,42. T-Shirt,train,Clothes_2of2.zip,Clothes/42. T-Shirt/MVI_4202.MOV,13550144,13358945
+Clothes/42. T-Shirt/MVI_3706.MOV,42. T-Shirt,train,Clothes_2of2.zip,Clothes/42. T-Shirt/MVI_3706.MOV,16723020,16471948
+Clothes/42. T-Shirt/MVI_3705.MOV,42. T-Shirt,train,Clothes_2of2.zip,Clothes/42. T-Shirt/MVI_3705.MOV,15586220,15341608
+Clothes/42. T-Shirt/MVI_4883.MOV,42. T-Shirt,train,Clothes_2of2.zip,Clothes/42. T-Shirt/MVI_4883.MOV,15779696,15278153
+Clothes/42. T-Shirt/MVI_5170.MOV,42. T-Shirt,train,Clothes_2of2.zip,Clothes/42. T-Shirt/MVI_5170.MOV,15228004,14761031
+Clothes/44. Shoes/MVI_3712.MOV,44. Shoes,train,Clothes_2of2.zip,Clothes/44. Shoes/MVI_3712.MOV,15588316,15386287
+Clothes/44. Shoes/MVI_5176.MOV,44. Shoes,train,Clothes_2of2.zip,Clothes/44. Shoes/MVI_5176.MOV,14297796,13885710
+Clothes/44. Shoes/MVI_5030.MOV,44. Shoes,train,Clothes_2of2.zip,Clothes/44. Shoes/MVI_5030.MOV,15814640,15286876
+Clothes/44. Shoes/MVI_4008.MOV,44. Shoes,validation,Clothes_2of2.zip,Clothes/44. Shoes/MVI_4008.MOV,16470112,16255100
+Clothes/44. Shoes/MVI_3856.MOV,44. Shoes,validation,Clothes_2of2.zip,Clothes/44. Shoes/MVI_3856.MOV,18377528,18151266
+Clothes/42. T-Shirt/MVI_5171.MOV,42. T-Shirt,validation,Clothes_2of2.zip,Clothes/42. T-Shirt/MVI_5171.MOV,14898552,14416972
+Clothes/42. T-Shirt/MVI_5023.MOV,42. T-Shirt,validation,Clothes_2of2.zip,Clothes/42. T-Shirt/MVI_5023.MOV,17416336,16876016
+Clothes/42. T-Shirt/MVI_3704.MOV,42. T-Shirt,test,Clothes_2of2.zip,Clothes/42. T-Shirt/MVI_3704.MOV,18968108,18713478
+Clothes/44. Shoes/MVI_4889.MOV,44. Shoes,test,Clothes_2of2.zip,Clothes/44. Shoes/MVI_4889.MOV,16768216,16241192
+Clothes/44. Shoes/MVI_5029.MOV,44. Shoes,test,Clothes_2of2.zip,Clothes/44. Shoes/MVI_5029.MOV,15145500,14683679
+Clothes/44. Shoes/MVI_4010.MOV,44. Shoes,test,Clothes_2of2.zip,Clothes/44. Shoes/MVI_4010.MOV,16385620,16146705
+Clothes/44. Shoes/MVI_3858.MOV,44. Shoes,test,Clothes_2of2.zip,Clothes/44. Shoes/MVI_3858.MOV,20338136,20089626
+Clothes/42. T-Shirt/MVI_4004.MOV,42. T-Shirt,test,Clothes_2of2.zip,Clothes/42. T-Shirt/MVI_4004.MOV,17444172,17178192
+Clothes/42. T-Shirt/MVI_3852.MOV,42. T-Shirt,test,Clothes_2of2.zip,Clothes/42. T-Shirt/MVI_3852.MOV,20284736,20069741
+Colours/47. Red/MVI_3720.MOV,47. Red,train,Colours_1of2.zip,Colours/47. Red/MVI_3720.MOV,13795224,13570301
+Colours/47. Red/MVI_4019.MOV,47. Red,train,Colours_1of2.zip,Colours/47. Red/MVI_4019.MOV,13786132,13566264
+Colours/47. Red/MVI_5038.MOV,47. Red,train,Colours_1of2.zip,Colours/47. Red/MVI_5038.MOV,12802732,12390129
+Colours/47. Red/MVI_8612.MP4,47. Red,train,Colours_1of2.zip,Colours/47. Red/MVI_8612.MP4,11390157,11301255
+Colours/47. Red/MVI_5184.MOV,47. Red,train,Colours_1of2.zip,Colours/47. Red/MVI_5184.MOV,11304652,10934924
+Colours/47. Red/MVI_4018.MOV,47. Red,train,Colours_1of2.zip,Colours/47. Red/MVI_4018.MOV,14461140,14232369
+Colours/47. Red/MVI_5037.MOV,47. Red,train,Colours_1of2.zip,Colours/47. Red/MVI_5037.MOV,11227724,10825764
+Colours/47. Red/MVI_4207.MOV,47. Red,train,Colours_1of2.zip,Colours/47. Red/MVI_4207.MOV,9493944,9333551
+Colours/47. Red/MVI_3721.MOV,47. Red,train,Colours_1of2.zip,Colours/47. Red/MVI_3721.MOV,11787800,11571684
+Colours/47. Red/MVI_4899.MOV,47. Red,train,Colours_1of2.zip,Colours/47. Red/MVI_4899.MOV,12944992,12514316
+Colours/47. Red/MVI_3868.MOV,47. Red,train,Colours_1of2.zip,Colours/47. Red/MVI_3868.MOV,15270096,15079388
+Colours/47. Red/MVI_4017.MOV,47. Red,train,Colours_1of2.zip,Colours/47. Red/MVI_4017.MOV,13181916,12983598
+Colours/47. Red/MVI_5185.MOV,47. Red,train,Colours_1of2.zip,Colours/47. Red/MVI_5185.MOV,10995556,10635736
+Colours/47. Red/MVI_3867.MOV,47. Red,train,Colours_1of2.zip,Colours/47. Red/MVI_3867.MOV,14351900,14156965
+Colours/47. Red/MVI_5039.MOV,47. Red,train,Colours_1of2.zip,Colours/47. Red/MVI_5039.MOV,12834736,12436159
+Colours/47. Red/MVI_3719.MOV,47. Red,train,Colours_1of2.zip,Colours/47. Red/MVI_3719.MOV,12787384,12603531
+Colours/47. Red/MVI_4897.MOV,47. Red,validation,Colours_1of2.zip,Colours/47. Red/MVI_4897.MOV,12249632,11820696
+Colours/47. Red/MVI_3866.MOV,47. Red,validation,Colours_1of2.zip,Colours/47. Red/MVI_3866.MOV,16367088,16138694
+Colours/47. Red/MVI_5186.MOV,47. Red,test,Colours_1of2.zip,Colours/47. Red/MVI_5186.MOV,11145252,10777025
+Colours/47. Red/MVI_4898.MOV,47. Red,test,Colours_1of2.zip,Colours/47. Red/MVI_4898.MOV,13363932,12915874
+Colours/54. Black/MVI_5206.MOV,54. Black,train,Colours_2of2.zip,Colours/54. Black/MVI_5206.MOV,11388924,11054120
+Colours/55. White/MVI_3891.MOV,55. White,train,Colours_2of2.zip,Colours/55. White/MVI_3891.MOV,18419080,18217963
+Colours/54. Black/MVI_4040.MOV,54. Black,train,Colours_2of2.zip,Colours/54. Black/MVI_4040.MOV,9662300,9490746
+Colours/55. White/MVI_5062.MOV,55. White,train,Colours_2of2.zip,Colours/55. White/MVI_5062.MOV,10053764,9705123
+Colours/55. White/MVI_5209.MOV,55. White,train,Colours_2of2.zip,Colours/55. White/MVI_5209.MOV,10903120,10518687
+Colours/54. Black/MVI_5059.MOV,54. Black,train,Colours_2of2.zip,Colours/54. Black/MVI_5059.MOV,10436304,10065226
+Colours/54. Black/MVI_4919.MOV,54. Black,train,Colours_2of2.zip,Colours/54. Black/MVI_4919.MOV,11908704,11524974
+Colours/54. Black/MVI_5208.MOV,54. Black,train,Colours_2of2.zip,Colours/54. Black/MVI_5208.MOV,11973808,11595203
+Colours/55. White/MVI_4923.MOV,55. White,train,Colours_2of2.zip,Colours/55. White/MVI_4923.MOV,9467500,9126796
+Colours/54. Black/MVI_4215.MOV,54. Black,train,Colours_2of2.zip,Colours/54. Black/MVI_4215.MOV,10544944,10381768
+Colours/55. White/MVI_8620.MP4,55. White,train,Colours_2of2.zip,Colours/55. White/MVI_8620.MP4,9633574,9545099
+Colours/55. White/MVI_3890.MOV,55. White,train,Colours_2of2.zip,Colours/55. White/MVI_3890.MOV,17203208,16977283
+Colours/55. White/MVI_3892.MOV,55. White,train,Colours_2of2.zip,Colours/55. White/MVI_3892.MOV,14835896,14656834
+Colours/55. White/MVI_4922.MOV,55. White,train,Colours_2of2.zip,Colours/55. White/MVI_4922.MOV,11525548,11154400
+Colours/55. White/MVI_3743.MOV,55. White,train,Colours_2of2.zip,Colours/55. White/MVI_3743.MOV,11076584,10907775
+Colours/55. White/MVI_4921.MOV,55. White,train,Colours_2of2.zip,Colours/55. White/MVI_4921.MOV,10873448,10490931
+Colours/54. Black/MVI_3889.MOV,54. Black,train,Colours_2of2.zip,Colours/54. Black/MVI_3889.MOV,12504368,12318191
+Colours/54. Black/MVI_3888.MOV,54. Black,train,Colours_2of2.zip,Colours/54. Black/MVI_3888.MOV,15641744,15408307
+Colours/54. Black/MVI_3741.MOV,54. Black,train,Colours_2of2.zip,Colours/54. Black/MVI_3741.MOV,11516132,11354644
+Colours/54. Black/MVI_3887.MOV,54. Black,train,Colours_2of2.zip,Colours/54. Black/MVI_3887.MOV,15021664,14787499
+Colours/55. White/MVI_5061.MOV,55. White,train,Colours_2of2.zip,Colours/55. White/MVI_5061.MOV,9396164,9123615
+Colours/54. Black/MVI_5058.MOV,54. Black,train,Colours_2of2.zip,Colours/54. Black/MVI_5058.MOV,9920340,9566930
+Colours/55. White/MVI_4043.MOV,55. White,train,Colours_2of2.zip,Colours/55. White/MVI_4043.MOV,12132536,11941417
+Colours/55. White/MVI_5210.MOV,55. White,train,Colours_2of2.zip,Colours/55. White/MVI_5210.MOV,13931792,13485924
+Colours/54. Black/MVI_8619.MP4,54. Black,train,Colours_2of2.zip,Colours/54. Black/MVI_8619.MP4,10216112,10127549
+Colours/54. Black/MVI_5060.MOV,54. Black,train,Colours_2of2.zip,Colours/54. Black/MVI_5060.MOV,8587600,8242661
+Colours/55. White/MVI_4042.MOV,55. White,train,Colours_2of2.zip,Colours/55. White/MVI_4042.MOV,12141196,11974255
+Colours/55. White/MVI_3745.MOV,55. White,train,Colours_2of2.zip,Colours/55. White/MVI_3745.MOV,9751880,9600662
+Colours/55. White/MVI_4216.MOV,55. White,train,Colours_2of2.zip,Colours/55. White/MVI_4216.MOV,9020512,8856498
+Colours/54. Black/MVI_4918.MOV,54. Black,train,Colours_2of2.zip,Colours/54. Black/MVI_4918.MOV,9391880,9054803
+Colours/55. White/MVI_4044.MOV,55. White,train,Colours_2of2.zip,Colours/55. White/MVI_4044.MOV,11701404,11496568
+Colours/54. Black/MVI_4039.MOV,54. Black,validation,Colours_2of2.zip,Colours/54. Black/MVI_4039.MOV,10120400,9954048
+Colours/55. White/MVI_3744.MOV,55. White,validation,Colours_2of2.zip,Colours/55. White/MVI_3744.MOV,9672156,9518216
+Colours/55. White/MVI_5063.MOV,55. White,validation,Colours_2of2.zip,Colours/55. White/MVI_5063.MOV,10857960,10467019
+Colours/54. Black/MVI_4920.MOV,54. Black,test,Colours_2of2.zip,Colours/54. Black/MVI_4920.MOV,11946828,11560206
+Colours/55. White/MVI_5211.MOV,55. White,test,Colours_2of2.zip,Colours/55. White/MVI_5211.MOV,12653616,12215576
+Colours/54. Black/MVI_3740.MOV,54. Black,test,Colours_2of2.zip,Colours/54. Black/MVI_3740.MOV,9518992,9371637
+Colours/54. Black/MVI_5207.MOV,54. Black,test,Colours_2of2.zip,Colours/54. Black/MVI_5207.MOV,12015640,11672090
+Colours/54. Black/MVI_3742.MOV,54. Black,test,Colours_2of2.zip,Colours/54. Black/MVI_3742.MOV,10064488,9886418
+Colours/54. Black/MVI_4041.MOV,54. Black,test,Colours_2of2.zip,Colours/54. Black/MVI_4041.MOV,11199864,11005788
+Days_and_Time/67. Monday/MVI_5449.MOV,67. Monday,train,Days_and_Time_1of3.zip,Days_and_Time/67. Monday/MVI_5449.MOV,11284588,10921410
+Days_and_Time/67. Monday/MVI_4594.MOV,67. Monday,train,Days_and_Time_1of3.zip,Days_and_Time/67. Monday/MVI_4594.MOV,13051196,12871726
+Days_and_Time/67. Monday/MVI_5009.MOV,67. Monday,train,Days_and_Time_1of3.zip,Days_and_Time/67. Monday/MVI_5009.MOV,10160172,10002139
+Days_and_Time/67. Monday/MVI_5010.MOV,67. Monday,train,Days_and_Time_1of3.zip,Days_and_Time/67. Monday/MVI_5010.MOV,10299596,10140946
+Days_and_Time/67. Monday/MVI_5446.MOV,67. Monday,train,Days_and_Time_1of3.zip,Days_and_Time/67. Monday/MVI_5446.MOV,11587012,11249833
+Days_and_Time/67. Monday/MVI_9142.MP4,67. Monday,train,Days_and_Time_1of3.zip,Days_and_Time/67. Monday/MVI_9142.MP4,9488659,9399465
+Days_and_Time/67. Monday/MVI_9143.MP4,67. Monday,train,Days_and_Time_1of3.zip,Days_and_Time/67. Monday/MVI_9143.MP4,10437137,10347652
+Days_and_Time/67. Monday/MVI_5011.MOV,67. Monday,train,Days_and_Time_1of3.zip,Days_and_Time/67. Monday/MVI_5011.MOV,11755336,11582214
+Days_and_Time/67. Monday/MVI_9144.MP4,67. Monday,train,Days_and_Time_1of3.zip,Days_and_Time/67. Monday/MVI_9144.MP4,8725432,8636255
+Days_and_Time/67. Monday/MVI_4592.MOV,67. Monday,train,Days_and_Time_1of3.zip,Days_and_Time/67. Monday/MVI_4592.MOV,11866584,11714999
+Days_and_Time/67. Monday/MVI_4591.MOV,67. Monday,train,Days_and_Time_1of3.zip,Days_and_Time/67. Monday/MVI_4591.MOV,12494544,12324457
+Days_and_Time/67. Monday/MVI_5448.MOV,67. Monday,validation,Days_and_Time_1of3.zip,Days_and_Time/67. Monday/MVI_5448.MOV,11971288,11606958
+Days_and_Time/67. Monday/MVI_5447.MOV,67. Monday,test,Days_and_Time_1of3.zip,Days_and_Time/67. Monday/MVI_5447.MOV,11785052,11433953
+Days_and_Time/67. Monday/MVI_4593.MOV,67. Monday,test,Days_and_Time_1of3.zip,Days_and_Time/67. Monday/MVI_4593.MOV,13211388,13046098
+Days_and_Time/78. Year/MVI_5491.MOV,78. Year,train,Days_and_Time_2of3.zip,Days_and_Time/78. Year/MVI_5491.MOV,9837988,9521981
+Days_and_Time/78. Year/MVI_9176.MP4,78. Year,train,Days_and_Time_2of3.zip,Days_and_Time/78. Year/MVI_9176.MP4,9359769,9271145
+Days_and_Time/78. Year/MVI_5048.MOV,78. Year,train,Days_and_Time_2of3.zip,Days_and_Time/78. Year/MVI_5048.MOV,7871516,7728423
+Days_and_Time/78. Year/MVI_5493.MOV,78. Year,train,Days_and_Time_2of3.zip,Days_and_Time/78. Year/MVI_5493.MOV,8587300,8297890
+Days_and_Time/78. Year/MVI_9178.MP4,78. Year,train,Days_and_Time_2of3.zip,Days_and_Time/78. Year/MVI_9178.MP4,10240973,10151801
+Days_and_Time/78. Year/MVI_5047.MOV,78. Year,train,Days_and_Time_2of3.zip,Days_and_Time/78. Year/MVI_5047.MOV,9871372,9721248
+Days_and_Time/78. Year/MVI_5492.MOV,78. Year,train,Days_and_Time_2of3.zip,Days_and_Time/78. Year/MVI_5492.MOV,9393028,9081231
+Days_and_Time/78. Year/MVI_9175.MP4,78. Year,validation,Days_and_Time_2of3.zip,Days_and_Time/78. Year/MVI_9175.MP4,8880862,8792121
+Days_and_Time/78. Year/MVI_4638.MOV,78. Year,test,Days_and_Time_2of3.zip,Days_and_Time/78. Year/MVI_4638.MOV,10992828,10839497
+Days_and_Time/78. Year/MVI_5494.MOV,78. Year,test,Days_and_Time_2of3.zip,Days_and_Time/78. Year/MVI_5494.MOV,10334136,9999438
+Days_and_Time/78. Year/MVI_4636.MOV,78. Year,test,Days_and_Time_2of3.zip,Days_and_Time/78. Year/MVI_4636.MOV,11455384,11299024
+Days_and_Time/78. Year/MVI_4635.MOV,78. Year,test,Days_and_Time_2of3.zip,Days_and_Time/78. Year/MVI_4635.MOV,12054952,11876718
+Days_and_Time/78. Year/MVI_4637.MOV,78. Year,test,Days_and_Time_2of3.zip,Days_and_Time/78. Year/MVI_4637.MOV,10782788,10630433
+Days_and_Time/78. Year/MVI_9177.MP4,78. Year,test,Days_and_Time_2of3.zip,Days_and_Time/78. Year/MVI_9177.MP4,8508984,8420207
+Days_and_Time/78. Year/MVI_5049.MOV,78. Year,test,Days_and_Time_2of3.zip,Days_and_Time/78. Year/MVI_5049.MOV,10986980,10797915
+Days_and_Time/86. Time/MVI_5524.MOV,86. Time,train,Days_and_Time_3of3.zip,Days_and_Time/86. Time/MVI_5524.MOV,8047324,7772350
+Days_and_Time/86. Time/MVI_4667.MOV,86. Time,train,Days_and_Time_3of3.zip,Days_and_Time/86. Time/MVI_4667.MOV,12528696,12327421
+Days_and_Time/86. Time/MVI_5079.MOV,86. Time,train,Days_and_Time_3of3.zip,Days_and_Time/86. Time/MVI_5079.MOV,9007476,8858812
+Days_and_Time/86. Time/MVI_4670.MOV,86. Time,train,Days_and_Time_3of3.zip,Days_and_Time/86. Time/MVI_4670.MOV,14369084,14193231
+Days_and_Time/86. Time/MVI_4668.MOV,86. Time,train,Days_and_Time_3of3.zip,Days_and_Time/86. Time/MVI_4668.MOV,12714756,12517904
+Days_and_Time/86. Time/MVI_5078.MOV,86. Time,train,Days_and_Time_3of3.zip,Days_and_Time/86. Time/MVI_5078.MOV,9464252,9311977
+Days_and_Time/86. Time/MVI_4669.MOV,86. Time,train,Days_and_Time_3of3.zip,Days_and_Time/86. Time/MVI_4669.MOV,16009976,15816480
+Days_and_Time/86. Time/MVI_9201.MP4,86. Time,train,Days_and_Time_3of3.zip,Days_and_Time/86. Time/MVI_9201.MP4,9741546,9652252
+Days_and_Time/86. Time/MVI_9203.MP4,86. Time,train,Days_and_Time_3of3.zip,Days_and_Time/86. Time/MVI_9203.MP4,8513627,8424357
+Days_and_Time/86. Time/MVI_9202.MP4,86. Time,train,Days_and_Time_3of3.zip,Days_and_Time/86. Time/MVI_9202.MP4,8754399,8665240
+Days_and_Time/86. Time/MVI_5526.MOV,86. Time,train,Days_and_Time_3of3.zip,Days_and_Time/86. Time/MVI_5526.MOV,9189556,8884337
+Days_and_Time/86. Time/MVI_9204.MP4,86. Time,validation,Days_and_Time_3of3.zip,Days_and_Time/86. Time/MVI_9204.MP4,8510236,8420946
+Days_and_Time/86. Time/MVI_5527.MOV,86. Time,test,Days_and_Time_3of3.zip,Days_and_Time/86. Time/MVI_5527.MOV,8719160,8429163
+Days_and_Time/86. Time/MVI_5525.MOV,86. Time,test,Days_and_Time_3of3.zip,Days_and_Time/86. Time/MVI_5525.MOV,8944204,8653006
+Days_and_Time/86. Time/MVI_5077.MOV,86. Time,test,Days_and_Time_3of3.zip,Days_and_Time/86. Time/MVI_5077.MOV,9667844,9520633
+Electronics/53. Fan/MVI_9099.MP4,53. Fan,train,Electronics_1of2.zip,Electronics/53. Fan/MVI_9099.MP4,13294075,13204367
+Electronics/53. Fan/MVI_4534.MOV,53. Fan,train,Electronics_1of2.zip,Electronics/53. Fan/MVI_4534.MOV,13151704,12988810
+Electronics/54. Cell phone/MVI_4540.MOV,54. Cell phone,train,Electronics_1of2.zip,Electronics/54. Cell phone/MVI_4540.MOV,9692928,9529738
+Electronics/53. Fan/MVI_4533.MOV,53. Fan,train,Electronics_1of2.zip,Electronics/53. Fan/MVI_4533.MOV,14650776,14481994
+Electronics/53. Fan/MVI_9097.MP4,53. Fan,train,Electronics_1of2.zip,Electronics/53. Fan/MVI_9097.MP4,11898976,11809433
+Electronics/53. Fan/MVI_4532.MOV,53. Fan,train,Electronics_1of2.zip,Electronics/53. Fan/MVI_4532.MOV,17527308,17315343
+Electronics/54. Cell phone/MVI_4538.MOV,54. Cell phone,train,Electronics_1of2.zip,Electronics/54. Cell phone/MVI_4538.MOV,10314732,10165855
+Electronics/54. Cell phone/MVI_5392.MOV,54. Cell phone,train,Electronics_1of2.zip,Electronics/54. Cell phone/MVI_5392.MOV,11318040,10961369
+Electronics/54. Cell phone/MVI_9101.MP4,54. Cell phone,train,Electronics_1of2.zip,Electronics/54. Cell phone/MVI_9101.MP4,10492518,10403223
+Electronics/54. Cell phone/MVI_5391.MOV,54. Cell phone,train,Electronics_1of2.zip,Electronics/54. Cell phone/MVI_5391.MOV,9827108,9502856
+Electronics/54. Cell phone/MVI_9102.MP4,54. Cell phone,train,Electronics_1of2.zip,Electronics/54. Cell phone/MVI_9102.MP4,9871536,9782713
+Electronics/53. Fan/MVI_9098.MP4,53. Fan,train,Electronics_1of2.zip,Electronics/53. Fan/MVI_9098.MP4,10967508,10878137
+Electronics/53. Fan/MVI_4966.MOV,53. Fan,train,Electronics_1of2.zip,Electronics/53. Fan/MVI_4966.MOV,11798512,11605895
+Electronics/53. Fan/MVI_5390.MOV,53. Fan,train,Electronics_1of2.zip,Electronics/53. Fan/MVI_5390.MOV,12312032,11937055
+Electronics/54. Cell phone/MVI_4539.MOV,54. Cell phone,train,Electronics_1of2.zip,Electronics/54. Cell phone/MVI_4539.MOV,11612800,11443627
+Electronics/53. Fan/MVI_4536.MOV,53. Fan,train,Electronics_1of2.zip,Electronics/53. Fan/MVI_4536.MOV,14386172,14205966
+Electronics/54. Cell phone/MVI_4968.MOV,54. Cell phone,train,Electronics_1of2.zip,Electronics/54. Cell phone/MVI_4968.MOV,13147256,12956751
+Electronics/53. Fan/MVI_4965.MOV,53. Fan,train,Electronics_1of2.zip,Electronics/53. Fan/MVI_4965.MOV,12548928,12364404
+Electronics/54. Cell phone/MVI_9100.MP4,54. Cell phone,train,Electronics_1of2.zip,Electronics/54. Cell phone/MVI_9100.MP4,11398778,11309528
+Electronics/53. Fan/MVI_5389.MOV,53. Fan,train,Electronics_1of2.zip,Electronics/53. Fan/MVI_5389.MOV,11930420,11560306
+Electronics/53. Fan/MVI_4964.MOV,53. Fan,validation,Electronics_1of2.zip,Electronics/53. Fan/MVI_4964.MOV,11777100,11623931
+Electronics/54. Cell phone/MVI_5394.MOV,54. Cell phone,validation,Electronics_1of2.zip,Electronics/54. Cell phone/MVI_5394.MOV,12860700,12452728
+Electronics/53. Fan/MVI_4535.MOV,53. Fan,test,Electronics_1of2.zip,Electronics/53. Fan/MVI_4535.MOV,12839080,12676202
+Electronics/54. Cell phone/MVI_4967.MOV,54. Cell phone,test,Electronics_1of2.zip,Electronics/54. Cell phone/MVI_4967.MOV,12220164,12062575
+Electronics/54. Cell phone/MVI_4537.MOV,54. Cell phone,test,Electronics_1of2.zip,Electronics/54. Cell phone/MVI_4537.MOV,10553264,10402598
+Electronics/54. Cell phone/MVI_5393.MOV,54. Cell phone,test,Electronics_1of2.zip,Electronics/54. Cell phone/MVI_5393.MOV,11383360,11030490
+Electronics/54. Cell phone/MVI_4969.MOV,54. Cell phone,test,Electronics_1of2.zip,Electronics/54. Cell phone/MVI_4969.MOV,15273772,15067214
+Electronics/53. Fan/MVI_5388.MOV,53. Fan,test,Electronics_1of2.zip,Electronics/53. Fan/MVI_5388.MOV,11468020,11135702
+Electronics/53. Fan/MVI_5387.MOV,53. Fan,test,Electronics_1of2.zip,Electronics/53. Fan/MVI_5387.MOV,12052308,11692307
+Greetings/48. Hello/MVI_0090.MOV,48. Hello,train,Greetings_1of2.zip,Greetings/48. Hello/MVI_0090.MOV,15525968,15108003
+Greetings/48. Hello/MVI_9983.MOV,48. Hello,train,Greetings_1of2.zip,Greetings/48. Hello/MVI_9983.MOV,11626756,11254084
+Greetings/48. Hello/MVI_0038.MOV,48. Hello,train,Greetings_1of2.zip,Greetings/48. Hello/MVI_0038.MOV,12696984,12310392
+Greetings/51. Good Morning/MVI_9932.MOV,51. Good Morning,train,Greetings_1of2.zip,Greetings/51. Good Morning/MVI_9932.MOV,12642280,12260683
+Greetings/48. Hello/MVI_0032.MOV,48. Hello,train,Greetings_1of2.zip,Greetings/48. Hello/MVI_0032.MOV,13252996,13043968
+Greetings/48. Hello/MVI_0089.MOV,48. Hello,train,Greetings_1of2.zip,Greetings/48. Hello/MVI_0089.MOV,15163632,14702817
+Greetings/51. Good Morning/MVI_9933.MOV,51. Good Morning,train,Greetings_1of2.zip,Greetings/51. Good Morning/MVI_9933.MOV,11981744,11632982
+Greetings/48. Hello/MVI_0037.MOV,48. Hello,train,Greetings_1of2.zip,Greetings/48. Hello/MVI_0037.MOV,11087200,10730227
+Greetings/51. Good Morning/MVI_9968.MOV,51. Good Morning,train,Greetings_1of2.zip,Greetings/51. Good Morning/MVI_9968.MOV,14908976,14725092
+Greetings/51. Good Morning/MVI_0048.MOV,51. Good Morning,train,Greetings_1of2.zip,Greetings/51. Good Morning/MVI_0048.MOV,9008624,8717527
+Greetings/51. Good Morning/MVI_0045.MOV,51. Good Morning,train,Greetings_1of2.zip,Greetings/51. Good Morning/MVI_0045.MOV,19834888,19556573
+Greetings/51. Good Morning/MVI_9970.MOV,51. Good Morning,train,Greetings_1of2.zip,Greetings/51. Good Morning/MVI_9970.MOV,17746444,17540430
+Greetings/48. Hello/MVI_9914.MOV,48. Hello,train,Greetings_1of2.zip,Greetings/48. Hello/MVI_9914.MOV,11887660,11550699
+Greetings/51. Good Morning/MVI_0047.MOV,51. Good Morning,train,Greetings_1of2.zip,Greetings/51. Good Morning/MVI_0047.MOV,13386028,13013701
+Greetings/51. Good Morning/MVI_0098.MOV,51. Good Morning,train,Greetings_1of2.zip,Greetings/51. Good Morning/MVI_0098.MOV,14729828,14305918
+Greetings/51. Good Morning/MVI_9935.MOV,51. Good Morning,train,Greetings_1of2.zip,Greetings/51. Good Morning/MVI_9935.MOV,10835472,10475290
+Greetings/48. Hello/MVI_9955.MOV,48. Hello,train,Greetings_1of2.zip,Greetings/48. Hello/MVI_9955.MOV,18231040,18019302
+Greetings/51. Good Morning/MVI_0100.MOV,51. Good Morning,train,Greetings_1of2.zip,Greetings/51. Good Morning/MVI_0100.MOV,14161452,13740193
+Greetings/51. Good Morning/MVI_0042.MOV,51. Good Morning,train,Greetings_1of2.zip,Greetings/51. Good Morning/MVI_0042.MOV,18834564,18595963
+Greetings/48. Hello/MVI_9984.MOV,48. Hello,train,Greetings_1of2.zip,Greetings/48. Hello/MVI_9984.MOV,10178964,9864802
+Greetings/48. Hello/MVI_9916.MOV,48. Hello,train,Greetings_1of2.zip,Greetings/48. Hello/MVI_9916.MOV,11123560,10773224
+Greetings/51. Good Morning/MVI_9991.MOV,51. Good Morning,train,Greetings_1of2.zip,Greetings/51. Good Morning/MVI_9991.MOV,12696444,12312575
+Greetings/48. Hello/MVI_9954.MOV,48. Hello,train,Greetings_1of2.zip,Greetings/48. Hello/MVI_9954.MOV,15017704,14823995
+Greetings/51. Good Morning/MVI_0043.MOV,51. Good Morning,train,Greetings_1of2.zip,Greetings/51. Good Morning/MVI_0043.MOV,18284864,18058003
+Greetings/48. Hello/MVI_9956.MOV,48. Hello,train,Greetings_1of2.zip,Greetings/48. Hello/MVI_9956.MOV,16523716,16306178
+Greetings/51. Good Morning/MVI_9934.MOV,51. Good Morning,train,Greetings_1of2.zip,Greetings/51. Good Morning/MVI_9934.MOV,12547096,12154048
+Greetings/51. Good Morning/MVI_0046.MOV,51. Good Morning,train,Greetings_1of2.zip,Greetings/51. Good Morning/MVI_0046.MOV,14090892,13676338
+Greetings/48. Hello/MVI_9917.MOV,48. Hello,train,Greetings_1of2.zip,Greetings/48. Hello/MVI_9917.MOV,10892712,10532782
+Greetings/48. Hello/MVI_0039.MOV,48. Hello,validation,Greetings_1of2.zip,Greetings/48. Hello/MVI_0039.MOV,11769880,11389688
+Greetings/51. Good Morning/MVI_0099.MOV,51. Good Morning,validation,Greetings_1of2.zip,Greetings/51. Good Morning/MVI_0099.MOV,14863564,14446368
+Greetings/51. Good Morning/MVI_0044.MOV,51. Good Morning,validation,Greetings_1of2.zip,Greetings/51. Good Morning/MVI_0044.MOV,18754164,18531374
+Greetings/51. Good Morning/MVI_9992.MOV,51. Good Morning,test,Greetings_1of2.zip,Greetings/51. Good Morning/MVI_9992.MOV,12716592,12309041
+Greetings/48. Hello/MVI_0031.MOV,48. Hello,test,Greetings_1of2.zip,Greetings/48. Hello/MVI_0031.MOV,14024412,13804670
+Greetings/48. Hello/MVI_9957.MOV,48. Hello,test,Greetings_1of2.zip,Greetings/48. Hello/MVI_9957.MOV,17157044,16939151
+Greetings/48. Hello/MVI_0029.MOV,48. Hello,test,Greetings_1of2.zip,Greetings/48. Hello/MVI_0029.MOV,13712892,13510728
+Greetings/51. Good Morning/MVI_9971.MOV,51. Good Morning,test,Greetings_1of2.zip,Greetings/51. Good Morning/MVI_9971.MOV,16063788,15844500
+Greetings/48. Hello/MVI_0030.MOV,48. Hello,test,Greetings_1of2.zip,Greetings/48. Hello/MVI_0030.MOV,16163032,15925494
+Greetings/51. Good Morning/MVI_9993.MOV,51. Good Morning,test,Greetings_1of2.zip,Greetings/51. Good Morning/MVI_9993.MOV,14055496,13683463
+Greetings/48. Hello/MVI_0091.MOV,48. Hello,test,Greetings_1of2.zip,Greetings/48. Hello/MVI_0091.MOV,17840700,17327266
+Greetings/48. Hello/MVI_9915.MOV,48. Hello,test,Greetings_1of2.zip,Greetings/48. Hello/MVI_9915.MOV,11495296,11132617
+Greetings/51. Good Morning/MVI_9969.MOV,51. Good Morning,test,Greetings_1of2.zip,Greetings/51. Good Morning/MVI_9969.MOV,17269852,17025485
+Greetings/48. Hello/MVI_9982.MOV,48. Hello,test,Greetings_1of2.zip,Greetings/48. Hello/MVI_9982.MOV,11152784,10779492
+Greetings/55. Thank you/MVI_0111.MOV,55. Thank you,train,Greetings_2of2.zip,Greetings/55. Thank you/MVI_0111.MOV,13864876,13471260
+Greetings/55. Thank you/MVI_9985.MOV,55. Thank you,train,Greetings_2of2.zip,Greetings/55. Thank you/MVI_9985.MOV,14458472,14223132
+Greetings/55. Thank you/MVI_0062.MOV,55. Thank you,train,Greetings_2of2.zip,Greetings/55. Thank you/MVI_0062.MOV,17267580,17046082
+Greetings/55. Thank you/MVI_0061.MOV,55. Thank you,train,Greetings_2of2.zip,Greetings/55. Thank you/MVI_0061.MOV,17957432,17732955
+Greetings/55. Thank you/MVI_9986.MOV,55. Thank you,train,Greetings_2of2.zip,Greetings/55. Thank you/MVI_9986.MOV,12043648,11815736
+Greetings/55. Thank you/MVI_0063.MOV,55. Thank you,train,Greetings_2of2.zip,Greetings/55. Thank you/MVI_0063.MOV,19074660,18847968
+Greetings/55. Thank you/MVI_0059.MOV,55. Thank you,train,Greetings_2of2.zip,Greetings/55. Thank you/MVI_0059.MOV,12591164,12189074
+Greetings/55. Thank you/MVI_9950.MOV,55. Thank you,train,Greetings_2of2.zip,Greetings/55. Thank you/MVI_9950.MOV,11518864,11146669
+Greetings/55. Thank you/MVI_0060.MOV,55. Thank you,train,Greetings_2of2.zip,Greetings/55. Thank you/MVI_0060.MOV,12557288,12179363
+Greetings/55. Thank you/MVI_0058.MOV,55. Thank you,train,Greetings_2of2.zip,Greetings/55. Thank you/MVI_0058.MOV,13534252,13120042
+Greetings/55. Thank you/MVI_0008.MOV,55. Thank you,train,Greetings_2of2.zip,Greetings/55. Thank you/MVI_0008.MOV,12309444,11909966
+Greetings/55. Thank you/MVI_0007.MOV,55. Thank you,train,Greetings_2of2.zip,Greetings/55. Thank you/MVI_0007.MOV,12163160,11759135
+Greetings/55. Thank you/MVI_9949.MOV,55. Thank you,train,Greetings_2of2.zip,Greetings/55. Thank you/MVI_9949.MOV,12565248,12184763
+Greetings/55. Thank you/MVI_0112.MOV,55. Thank you,validation,Greetings_2of2.zip,Greetings/55. Thank you/MVI_0112.MOV,16705156,16219195
+Greetings/55. Thank you/MVI_0060_.MOV,55. Thank you,test,Greetings_2of2.zip,Greetings/55. Thank you/MVI_0060_.MOV,17902844,17672421
+Greetings/55. Thank you/MVI_9984.MOV,55. Thank you,test,Greetings_2of2.zip,Greetings/55. Thank you/MVI_9984.MOV,13244668,13071637
+Greetings/55. Thank you/MVI_0006.MOV,55. Thank you,test,Greetings_2of2.zip,Greetings/55. Thank you/MVI_0006.MOV,11611048,11265457
+Greetings/55. Thank you/MVI_0113.MOV,55. Thank you,test,Greetings_2of2.zip,Greetings/55. Thank you/MVI_0113.MOV,17971356,17471762
+Greetings/55. Thank you/MVI_9987.MOV,55. Thank you,test,Greetings_2of2.zip,Greetings/55. Thank you/MVI_9987.MOV,13638524,13383325
+Greetings/55. Thank you/MVI_9948.MOV,55. Thank you,test,Greetings_2of2.zip,Greetings/55. Thank you/MVI_9948.MOV,11864028,11522258
+Greetings/55. Thank you/MVI_9951.MOV,55. Thank you,test,Greetings_2of2.zip,Greetings/55. Thank you/MVI_9951.MOV,12040436,11660401
+Home/28. Window/MVI_8769.MP4,28. Window,train,Home_1of4.zip,Home/28. Window/MVI_8769.MP4,15526921,15436775
+Home/28. Window/MVI_4365.MOV,28. Window,train,Home_1of4.zip,Home/28. Window/MVI_4365.MOV,17890840,17674166
+Home/28. Window/MVI_4362.MOV,28. Window,train,Home_1of4.zip,Home/28. Window/MVI_4362.MOV,18110396,17900621
+Home/28. Window/MVI_4882.MOV,28. Window,train,Home_1of4.zip,Home/28. Window/MVI_4882.MOV,14591872,14384129
+Home/28. Window/MVI_4881.MOV,28. Window,train,Home_1of4.zip,Home/28. Window/MVI_4881.MOV,15758000,15542734
+Home/28. Window/MVI_4364.MOV,28. Window,train,Home_1of4.zip,Home/28. Window/MVI_4364.MOV,18949160,18731470
+Home/28. Window/MVI_4883.MOV,28. Window,train,Home_1of4.zip,Home/28. Window/MVI_4883.MOV,14501892,14313944
+Home/28. Window/MVI_9014.MP4,28. Window,train,Home_1of4.zip,Home/28. Window/MVI_9014.MP4,12349592,12260984
+Home/28. Window/MVI_8766.MP4,28. Window,train,Home_1of4.zip,Home/28. Window/MVI_8766.MP4,15295818,15205600
+Home/28. Window/MVI_8767.MP4,28. Window,train,Home_1of4.zip,Home/28. Window/MVI_8767.MP4,15061579,14971433
+Home/28. Window/MVI_9013.MP4,28. Window,validation,Home_1of4.zip,Home/28. Window/MVI_9013.MP4,10831156,10742470
+Home/28. Window/MVI_9015.MP4,28. Window,test,Home_1of4.zip,Home/28. Window/MVI_9015.MP4,13188014,13099412
+Home/28. Window/MVI_4363.MOV,28. Window,test,Home_1of4.zip,Home/28. Window/MVI_4363.MOV,15223584,15014467
+Home/28. Window/MVI_8768.MP4,28. Window,test,Home_1of4.zip,Home/28. Window/MVI_8768.MP4,15891016,15800786
+Home/34. Pen/MVI_4390.MOV,34. Pen,train,Home_2of4.zip,Home/34. Pen/MVI_4390.MOV,12383744,12178151
+Home/34. Pen/MVI_4387.MOV,34. Pen,train,Home_2of4.zip,Home/34. Pen/MVI_4387.MOV,14319812,14141438
+Home/34. Pen/MVI_4907.MOV,34. Pen,train,Home_2of4.zip,Home/34. Pen/MVI_4907.MOV,10226832,10070843
+Home/34. Pen/MVI_4908.MOV,34. Pen,train,Home_2of4.zip,Home/34. Pen/MVI_4908.MOV,12496656,12326114
+Home/34. Pen/MVI_4388.MOV,34. Pen,train,Home_2of4.zip,Home/34. Pen/MVI_4388.MOV,11596432,11437072
+Home/34. Pen/MVI_4389.MOV,34. Pen,train,Home_2of4.zip,Home/34. Pen/MVI_4389.MOV,11704800,11523797
+Home/34. Pen/MVI_9033.MP4,34. Pen,train,Home_2of4.zip,Home/34. Pen/MVI_9033.MP4,10582317,10493625
+Home/34. Pen/MVI_8791.MP4,34. Pen,train,Home_2of4.zip,Home/34. Pen/MVI_8791.MP4,8702946,8614322
+Home/34. Pen/MVI_9032.MP4,34. Pen,train,Home_2of4.zip,Home/34. Pen/MVI_9032.MP4,9745421,9657018
+Home/34. Pen/MVI_9034.MP4,34. Pen,train,Home_2of4.zip,Home/34. Pen/MVI_9034.MP4,9166781,9078306
+Home/34. Pen/MVI_8794.MP4,34. Pen,train,Home_2of4.zip,Home/34. Pen/MVI_8794.MP4,9750088,9661284
+Home/34. Pen/MVI_8795.MP4,34. Pen,validation,Home_2of4.zip,Home/34. Pen/MVI_8795.MP4,9881710,9792976
+Home/34. Pen/MVI_4906.MOV,34. Pen,test,Home_2of4.zip,Home/34. Pen/MVI_4906.MOV,11234916,11079723
+Home/34. Pen/MVI_8793.MP4,34. Pen,test,Home_2of4.zip,Home/34. Pen/MVI_8793.MP4,10457746,10368626
+Home/40. Paint/MVI_4413.MOV,40. Paint,train,Home_3of4.zip,Home/40. Paint/MVI_4413.MOV,11509944,11352832
+Home/40. Paint/MVI_9051.MP4,40. Paint,train,Home_3of4.zip,Home/40. Paint/MVI_9051.MP4,10695047,10606530
+Home/40. Paint/MVI_4412.MOV,40. Paint,train,Home_3of4.zip,Home/40. Paint/MVI_4412.MOV,11936080,11766268
+Home/40. Paint/MVI_9053.MP4,40. Paint,train,Home_3of4.zip,Home/40. Paint/MVI_9053.MP4,10827962,10739296
+Home/40. Paint/MVI_4927.MOV,40. Paint,train,Home_3of4.zip,Home/40. Paint/MVI_4927.MOV,14193052,14001601
+Home/40. Paint/MVI_9052.MP4,40. Paint,train,Home_3of4.zip,Home/40. Paint/MVI_9052.MP4,10565286,10476910
+Home/40. Paint/MVI_4928.MOV,40. Paint,train,Home_3of4.zip,Home/40. Paint/MVI_4928.MOV,12463048,12273900
+Home/40. Paint/MVI_8818.MP4,40. Paint,train,Home_3of4.zip,Home/40. Paint/MVI_8818.MP4,10454430,10365088
+Home/40. Paint/MVI_4414.MOV,40. Paint,train,Home_3of4.zip,Home/40. Paint/MVI_4414.MOV,11604244,11423948
+Home/40. Paint/MVI_4926.MOV,40. Paint,train,Home_3of4.zip,Home/40. Paint/MVI_4926.MOV,13954884,13776597
+Home/40. Paint/MVI_8819.MP4,40. Paint,train,Home_3of4.zip,Home/40. Paint/MVI_8819.MP4,10692848,10603304
+Home/40. Paint/MVI_8820.MP4,40. Paint,validation,Home_3of4.zip,Home/40. Paint/MVI_8820.MP4,10099773,10010271
+Home/40. Paint/MVI_4415.MOV,40. Paint,test,Home_3of4.zip,Home/40. Paint/MVI_4415.MOV,12438076,12267510
+Home/40. Paint/MVI_8821.MP4,40. Paint,test,Home_3of4.zip,Home/40. Paint/MVI_8821.MP4,11377020,11287902
+Home/40. Paint/MVI_8817.MP4,40. Paint,test,Home_3of4.zip,Home/40. Paint/MVI_8817.MP4,11738612,11649283
+Jobs/91. Priest/MVI_5345.MOV,91. Priest,train,Jobs_1of2.zip,Jobs/91. Priest/MVI_5345.MOV,9838764,9521251
+Jobs/84. Teacher/MVI_8866.MP4,84. Teacher,train,Jobs_1of2.zip,Jobs/84. Teacher/MVI_8866.MP4,9545650,9457235
+Jobs/91. Priest/MVI_8887.MP4,91. Priest,train,Jobs_1of2.zip,Jobs/91. Priest/MVI_8887.MP4,9630751,9542344
+Jobs/84. Teacher/MVI_4744.MOV,84. Teacher,train,Jobs_1of2.zip,Jobs/84. Teacher/MVI_4744.MOV,11671000,11510370
+Jobs/84. Teacher/MVI_4459.MOV,84. Teacher,train,Jobs_1of2.zip,Jobs/84. Teacher/MVI_4459.MOV,17576476,17377303
+Jobs/84. Teacher/MVI_8864.MP4,84. Teacher,train,Jobs_1of2.zip,Jobs/84. Teacher/MVI_8864.MP4,11352196,11263279
+Jobs/91. Priest/MVI_8889.MP4,91. Priest,train,Jobs_1of2.zip,Jobs/91. Priest/MVI_8889.MP4,10190922,10102709
+Jobs/84. Teacher/MVI_8865.MP4,84. Teacher,train,Jobs_1of2.zip,Jobs/84. Teacher/MVI_8865.MP4,8989480,8900743
+Jobs/91. Priest/MVI_5344.MOV,91. Priest,train,Jobs_1of2.zip,Jobs/91. Priest/MVI_5344.MOV,10329564,9995586
+Jobs/91. Priest/MVI_4488.MOV,91. Priest,train,Jobs_1of2.zip,Jobs/91. Priest/MVI_4488.MOV,17330048,17134676
+Jobs/84. Teacher/MVI_5312.MOV,84. Teacher,train,Jobs_1of2.zip,Jobs/84. Teacher/MVI_5312.MOV,11087100,10796895
+Jobs/91. Priest/MVI_4489.MOV,91. Priest,train,Jobs_1of2.zip,Jobs/91. Priest/MVI_4489.MOV,13293824,13126685
+Jobs/84. Teacher/MVI_4746.MOV,84. Teacher,train,Jobs_1of2.zip,Jobs/84. Teacher/MVI_4746.MOV,12898488,12729366
+Jobs/84. Teacher/MVI_4458.MOV,84. Teacher,train,Jobs_1of2.zip,Jobs/84. Teacher/MVI_4458.MOV,16373484,16190149
+Jobs/84. Teacher/MVI_5311.MOV,84. Teacher,train,Jobs_1of2.zip,Jobs/84. Teacher/MVI_5311.MOV,10864424,10532459
+Jobs/91. Priest/MVI_4487.MOV,91. Priest,train,Jobs_1of2.zip,Jobs/91. Priest/MVI_4487.MOV,14099616,13907103
+Jobs/91. Priest/MVI_5342.MOV,91. Priest,train,Jobs_1of2.zip,Jobs/91. Priest/MVI_5342.MOV,11621904,11255757
+Jobs/84. Teacher/MVI_5310.MOV,84. Teacher,train,Jobs_1of2.zip,Jobs/84. Teacher/MVI_5310.MOV,13386780,12988816
+Jobs/91. Priest/MVI_4490.MOV,91. Priest,train,Jobs_1of2.zip,Jobs/91. Priest/MVI_4490.MOV,16226700,16036099
+Jobs/91. Priest/MVI_5343.MOV,91. Priest,train,Jobs_1of2.zip,Jobs/91. Priest/MVI_5343.MOV,11705784,11348424
+Jobs/91. Priest/MVI_4771.MOV,91. Priest,train,Jobs_1of2.zip,Jobs/91. Priest/MVI_4771.MOV,12187816,11998963
+Jobs/91. Priest/MVI_4770.MOV,91. Priest,train,Jobs_1of2.zip,Jobs/91. Priest/MVI_4770.MOV,13408356,13179526
+Jobs/91. Priest/MVI_4486.MOV,91. Priest,train,Jobs_1of2.zip,Jobs/91. Priest/MVI_4486.MOV,17798972,17573845
+Jobs/91. Priest/MVI_8888.MP4,91. Priest,validation,Jobs_1of2.zip,Jobs/91. Priest/MVI_8888.MP4,9775104,9687031
+Jobs/84. Teacher/MVI_4745.MOV,84. Teacher,validation,Jobs_1of2.zip,Jobs/84. Teacher/MVI_4745.MOV,14119988,13937278
+Jobs/84. Teacher/MVI_5313.MOV,84. Teacher,test,Jobs_1of2.zip,Jobs/84. Teacher/MVI_5313.MOV,11960916,11609119
+Jobs/84. Teacher/MVI_4460.MOV,84. Teacher,test,Jobs_1of2.zip,Jobs/84. Teacher/MVI_4460.MOV,15139164,14955460
+Jobs/84. Teacher/MVI_4457.MOV,84. Teacher,test,Jobs_1of2.zip,Jobs/84. Teacher/MVI_4457.MOV,14978288,14799588
+Jobs/91. Priest/MVI_4772.MOV,91. Priest,test,Jobs_1of2.zip,Jobs/91. Priest/MVI_4772.MOV,10646512,10471982
+Means_of_Transportation/11. Car/MVI_4177.MOV,11. Car,train,Means_of_Transportation_1of2.zip,Means_of_Transportation/11. Car/MVI_4177.MOV,18797012,18577179
+Means_of_Transportation/11. Car/MVI_3238.MOV,11. Car,train,Means_of_Transportation_1of2.zip,Means_of_Transportation/11. Car/MVI_3238.MOV,23494520,23231010
+Means_of_Transportation/11. Car/MVI_8584.MP4,11. Car,train,Means_of_Transportation_1of2.zip,Means_of_Transportation/11. Car/MVI_8584.MP4,13272773,13183024
+Means_of_Transportation/11. Car/MVI_3146.MOV,11. Car,train,Means_of_Transportation_1of2.zip,Means_of_Transportation/11. Car/MVI_3146.MOV,33888916,33563083
+Means_of_Transportation/11. Car/MVI_3239.MOV,11. Car,train,Means_of_Transportation_1of2.zip,Means_of_Transportation/11. Car/MVI_3239.MOV,24290212,24037599
+Means_of_Transportation/11. Car/MVI_4176.MOV,11. Car,train,Means_of_Transportation_1of2.zip,Means_of_Transportation/11. Car/MVI_4176.MOV,16547180,16339273
+Means_of_Transportation/11. Car/MVI_4178.MOV,11. Car,train,Means_of_Transportation_1of2.zip,Means_of_Transportation/11. Car/MVI_4178.MOV,17291188,17082338
+Means_of_Transportation/11. Car/MVI_8583.MP4,11. Car,train,Means_of_Transportation_1of2.zip,Means_of_Transportation/11. Car/MVI_8583.MP4,14098403,14008399
+Means_of_Transportation/11. Car/MVI_3209.MOV,11. Car,train,Means_of_Transportation_1of2.zip,Means_of_Transportation/11. Car/MVI_3209.MOV,24461472,24193359
+Means_of_Transportation/11. Car/MVI_3147.MOV,11. Car,train,Means_of_Transportation_1of2.zip,Means_of_Transportation/11. Car/MVI_3147.MOV,35089580,34747730
+Means_of_Transportation/11. Car/MVI_3211.MOV,11. Car,train,Means_of_Transportation_1of2.zip,Means_of_Transportation/11. Car/MVI_3211.MOV,20947632,20727350
+Means_of_Transportation/11. Car/MVI_3117.MOV,11. Car,train,Means_of_Transportation_1of2.zip,Means_of_Transportation/11. Car/MVI_3117.MOV,22267368,22017084
+Means_of_Transportation/11. Car/MVI_3175.MOV,11. Car,train,Means_of_Transportation_1of2.zip,Means_of_Transportation/11. Car/MVI_3175.MOV,21955888,21722715
+Means_of_Transportation/11. Car/MVI_3210.MOV,11. Car,train,Means_of_Transportation_1of2.zip,Means_of_Transportation/11. Car/MVI_3210.MOV,21691672,21418861
+Means_of_Transportation/11. Car/MVI_3118.MOV,11. Car,validation,Means_of_Transportation_1of2.zip,Means_of_Transportation/11. Car/MVI_3118.MOV,26531624,26252620
+Means_of_Transportation/11. Car/MVI_3240.MOV,11. Car,validation,Means_of_Transportation_1of2.zip,Means_of_Transportation/11. Car/MVI_3240.MOV,21856652,21616026
+Means_of_Transportation/11. Car/MVI_3145.MOV,11. Car,test,Means_of_Transportation_1of2.zip,Means_of_Transportation/11. Car/MVI_3145.MOV,31490904,31207613
+Means_of_Transportation/11. Car/MVI_3174.MOV,11. Car,test,Means_of_Transportation_1of2.zip,Means_of_Transportation/11. Car/MVI_3174.MOV,22202424,21976108
+Means_of_Transportation/11. Car/MVI_3116.MOV,11. Car,test,Means_of_Transportation_1of2.zip,Means_of_Transportation/11. Car/MVI_3116.MOV,23977880,23731191
+Means_of_Transportation/11. Car/MVI_3176.MOV,11. Car,test,Means_of_Transportation_1of2.zip,Means_of_Transportation/11. Car/MVI_3176.MOV,21706556,21477277
+Means_of_Transportation/16. train ticket/MVI_8596.MP4,16. train ticket,train,Means_of_Transportation_2of2.zip,Means_of_Transportation/16. train ticket/MVI_8596.MP4,15514378,15424508
+Means_of_Transportation/16. train ticket/MVI_3196.MOV,16. train ticket,train,Means_of_Transportation_2of2.zip,Means_of_Transportation/16. train ticket/MVI_3196.MOV,23149956,22905926
+Means_of_Transportation/16. train ticket/MVI_3134.MOV,16. train ticket,train,Means_of_Transportation_2of2.zip,Means_of_Transportation/16. train ticket/MVI_3134.MOV,22829404,22554108
+Means_of_Transportation/16. train ticket/MVI_4191.MOV,16. train ticket,train,Means_of_Transportation_2of2.zip,Means_of_Transportation/16. train ticket/MVI_4191.MOV,16996400,16782011
+Means_of_Transportation/16. train ticket/MVI_3226.MOV,16. train ticket,train,Means_of_Transportation_2of2.zip,Means_of_Transportation/16. train ticket/MVI_3226.MOV,18251076,18041993
+Means_of_Transportation/16. train ticket/MVI_3254.MOV,16. train ticket,train,Means_of_Transportation_2of2.zip,Means_of_Transportation/16. train ticket/MVI_3254.MOV,16600964,16359195
+Means_of_Transportation/16. train ticket/MVI_3162.MOV,16. train ticket,train,Means_of_Transportation_2of2.zip,Means_of_Transportation/16. train ticket/MVI_3162.MOV,18701504,18492832
+Means_of_Transportation/16. train ticket/MVI_3255.MOV,16. train ticket,train,Means_of_Transportation_2of2.zip,Means_of_Transportation/16. train ticket/MVI_3255.MOV,18056876,17814011
+Means_of_Transportation/16. train ticket/MVI_3164.MOV,16. train ticket,train,Means_of_Transportation_2of2.zip,Means_of_Transportation/16. train ticket/MVI_3164.MOV,24594248,24321251
+Means_of_Transportation/16. train ticket/MVI_3133.MOV,16. train ticket,train,Means_of_Transportation_2of2.zip,Means_of_Transportation/16. train ticket/MVI_3133.MOV,23527420,23265065
+Means_of_Transportation/16. train ticket/MVI_3194.MOV,16. train ticket,train,Means_of_Transportation_2of2.zip,Means_of_Transportation/16. train ticket/MVI_3194.MOV,22462924,22194290
+Means_of_Transportation/16. train ticket/MVI_3224.MOV,16. train ticket,train,Means_of_Transportation_2of2.zip,Means_of_Transportation/16. train ticket/MVI_3224.MOV,20818912,20595284
+Means_of_Transportation/16. train ticket/MVI_4192.MOV,16. train ticket,validation,Means_of_Transportation_2of2.zip,Means_of_Transportation/16. train ticket/MVI_4192.MOV,17574620,17363071
+Means_of_Transportation/16. train ticket/MVI_3195.MOV,16. train ticket,test,Means_of_Transportation_2of2.zip,Means_of_Transportation/16. train ticket/MVI_3195.MOV,22738928,22465492
+Means_of_Transportation/16. train ticket/MVI_8597.MP4,16. train ticket,test,Means_of_Transportation_2of2.zip,Means_of_Transportation/16. train ticket/MVI_8597.MP4,13280523,13190994
+Means_of_Transportation/16. train ticket/MVI_3225.MOV,16. train ticket,test,Means_of_Transportation_2of2.zip,Means_of_Transportation/16. train ticket/MVI_3225.MOV,22247408,21970061
+Means_of_Transportation/16. train ticket/MVI_3132.MOV,16. train ticket,test,Means_of_Transportation_2of2.zip,Means_of_Transportation/16. train ticket/MVI_3132.MOV,20216816,19938676
+Means_of_Transportation/16. train ticket/MVI_3253.MOV,16. train ticket,test,Means_of_Transportation_2of2.zip,Means_of_Transportation/16. train ticket/MVI_3253.MOV,16865824,16608366
+Means_of_Transportation/16. train ticket/MVI_3197.MOV,16. train ticket,test,Means_of_Transportation_2of2.zip,Means_of_Transportation/16. train ticket/MVI_3197.MOV,23155688,22885775
+Means_of_Transportation/16. train ticket/MVI_4193.MOV,16. train ticket,test,Means_of_Transportation_2of2.zip,Means_of_Transportation/16. train ticket/MVI_4193.MOV,16283392,16093040
+Means_of_Transportation/16. train ticket/MVI_3163.MOV,16. train ticket,test,Means_of_Transportation_2of2.zip,Means_of_Transportation/16. train ticket/MVI_3163.MOV,19462900,19247752
+People/61. Father/MVI_4940.MOV,61. Father,train,People_1of5.zip,People/61. Father/MVI_4940.MOV,13544880,13121577
+People/61. Father/MVI_4062.MOV,61. Father,train,People_1of5.zip,People/61. Father/MVI_4062.MOV,12010476,11834570
+People/61. Father/MVI_3765.MOV,61. Father,train,People_1of5.zip,People/61. Father/MVI_3765.MOV,12191580,11999310
+People/61. Father/MVI_3764.MOV,61. Father,train,People_1of5.zip,People/61. Father/MVI_3764.MOV,12535720,12349494
+People/61. Father/MVI_4061.MOV,61. Father,train,People_1of5.zip,People/61. Father/MVI_4061.MOV,12181340,11998468
+People/61. Father/MVI_5229.MOV,61. Father,train,People_1of5.zip,People/61. Father/MVI_5229.MOV,10597040,10234551
+People/61. Father/MVI_4223.MOV,61. Father,train,People_1of5.zip,People/61. Father/MVI_4223.MOV,13744704,13560971
+People/61. Father/MVI_3910.MOV,61. Father,train,People_1of5.zip,People/61. Father/MVI_3910.MOV,15485144,15270411
+People/61. Father/MVI_5227.MOV,61. Father,train,People_1of5.zip,People/61. Father/MVI_5227.MOV,11207432,10819337
+People/61. Father/MVI_4942.MOV,61. Father,train,People_1of5.zip,People/61. Father/MVI_4942.MOV,13344688,12921196
+People/61. Father/MVI_3912.MOV,61. Father,train,People_1of5.zip,People/61. Father/MVI_3912.MOV,20671912,20407813
+People/61. Father/MVI_3763.MOV,61. Father,train,People_1of5.zip,People/61. Father/MVI_3763.MOV,11256856,11097909
+People/61. Father/MVI_5228.MOV,61. Father,train,People_1of5.zip,People/61. Father/MVI_5228.MOV,11078156,10705978
+People/61. Father/MVI_5081.MOV,61. Father,train,People_1of5.zip,People/61. Father/MVI_5081.MOV,13460204,13031204
+People/61. Father/MVI_4941.MOV,61. Father,train,People_1of5.zip,People/61. Father/MVI_4941.MOV,10985096,10610448
+People/61. Father/MVI_4060.MOV,61. Father,train,People_1of5.zip,People/61. Father/MVI_4060.MOV,11875776,11683047
+People/61. Father/MVI_3909.MOV,61. Father,validation,People_1of5.zip,People/61. Father/MVI_3909.MOV,15539808,15301931
+People/61. Father/MVI_8626.MP4,61. Father,validation,People_1of5.zip,People/61. Father/MVI_8626.MP4,10109812,10021157
+People/61. Father/MVI_5082.MOV,61. Father,test,People_1of5.zip,People/61. Father/MVI_5082.MOV,15063872,14629333
+People/61. Father/MVI_5080.MOV,61. Father,test,People_1of5.zip,People/61. Father/MVI_5080.MOV,13161208,12753711
+People/66. Brother/MVI_8631.MP4,66. Brother,train,People_2of5.zip,People/66. Brother/MVI_8631.MP4,9768468,9679921
+People/66. Brother/MVI_4075.MOV,66. Brother,train,People_2of5.zip,People/66. Brother/MVI_4075.MOV,12998436,12814633
+People/66. Brother/MVI_4230.MOV,66. Brother,train,People_2of5.zip,People/66. Brother/MVI_4230.MOV,11238576,11076838
+People/66. Brother/MVI_3780.MOV,66. Brother,train,People_2of5.zip,People/66. Brother/MVI_3780.MOV,12776336,12565145
+People/66. Brother/MVI_5243.MOV,66. Brother,train,People_2of5.zip,People/66. Brother/MVI_5243.MOV,12686632,12298982
+People/66. Brother/MVI_3781.MOV,66. Brother,train,People_2of5.zip,People/66. Brother/MVI_3781.MOV,13488588,13298911
+People/66. Brother/MVI_5096.MOV,66. Brother,train,People_2of5.zip,People/66. Brother/MVI_5096.MOV,14340872,13894609
+People/66. Brother/MVI_4957.MOV,66. Brother,train,People_2of5.zip,People/66. Brother/MVI_4957.MOV,12123360,11735831
+People/66. Brother/MVI_5244.MOV,66. Brother,train,People_2of5.zip,People/66. Brother/MVI_5244.MOV,13513596,13100839
+People/66. Brother/MVI_3928.MOV,66. Brother,train,People_2of5.zip,People/66. Brother/MVI_3928.MOV,18598644,18358351
+People/66. Brother/MVI_5095.MOV,66. Brother,train,People_2of5.zip,People/66. Brother/MVI_5095.MOV,13409008,12984009
+People/66. Brother/MVI_4956.MOV,66. Brother,train,People_2of5.zip,People/66. Brother/MVI_4956.MOV,11673840,11290251
+People/66. Brother/MVI_4076.MOV,66. Brother,train,People_2of5.zip,People/66. Brother/MVI_4076.MOV,11894732,11714674
+People/66. Brother/MVI_4955.MOV,66. Brother,train,People_2of5.zip,People/66. Brother/MVI_4955.MOV,9083588,8753250
+People/66. Brother/MVI_5245.MOV,66. Brother,validation,People_2of5.zip,People/66. Brother/MVI_5245.MOV,13755048,13356490
+People/66. Brother/MVI_3778.MOV,66. Brother,validation,People_2of5.zip,People/66. Brother/MVI_3778.MOV,13006652,12822011
+People/66. Brother/MVI_5097.MOV,66. Brother,test,People_2of5.zip,People/66. Brother/MVI_5097.MOV,15258916,14792186
+People/66. Brother/MVI_3927.MOV,66. Brother,test,People_2of5.zip,People/66. Brother/MVI_3927.MOV,18162160,17938101
+People/66. Brother/MVI_3929.MOV,66. Brother,test,People_2of5.zip,People/66. Brother/MVI_3929.MOV,15527568,15305823
+People/66. Brother/MVI_4077.MOV,66. Brother,test,People_2of5.zip,People/66. Brother/MVI_4077.MOV,11234064,11057336
+People/66. Brother/MVI_3779.MOV,66. Brother,test,People_2of5.zip,People/66. Brother/MVI_3779.MOV,12184928,12009469
+People/78. Girl/MVI_4243.MOV,78. Girl,train,People_4of5.zip,People/78. Girl/MVI_4243.MOV,14028824,13844439
+People/77. Boy/MVI_3814.MOV,77. Boy,train,People_4of5.zip,People/77. Boy/MVI_3814.MOV,13830468,13639857
+People/78. Girl/MVI_3818.MOV,78. Girl,train,People_4of5.zip,People/78. Girl/MVI_3818.MOV,11366916,11182548
+People/78. Girl/MVI_8645.MP4,78. Girl,train,People_4of5.zip,People/78. Girl/MVI_8645.MP4,9881380,9793117
+People/77. Boy/MVI_3816.MOV,77. Boy,train,People_4of5.zip,People/77. Boy/MVI_3816.MOV,11697612,11523821
+People/78. Girl/MVI_3817.MOV,78. Girl,train,People_4of5.zip,People/78. Girl/MVI_3817.MOV,11113052,10942084
+People/78. Girl/MVI_5288.MOV,78. Girl,train,People_4of5.zip,People/78. Girl/MVI_5288.MOV,10347184,9979351
+People/77. Boy/MVI_5286.MOV,77. Boy,train,People_4of5.zip,People/77. Boy/MVI_5286.MOV,11252224,10874318
+People/78. Girl/MVI_3965.MOV,78. Girl,train,People_4of5.zip,People/78. Girl/MVI_3965.MOV,16387672,16193907
+People/77. Boy/MVI_5285.MOV,77. Boy,train,People_4of5.zip,People/77. Boy/MVI_5285.MOV,12001980,11607799
+People/77. Boy/MVI_4982.MOV,77. Boy,train,People_4of5.zip,People/77. Boy/MVI_4982.MOV,11407312,11012475
+People/77. Boy/MVI_4981.MOV,77. Boy,train,People_4of5.zip,People/77. Boy/MVI_4981.MOV,12102452,11710242
+People/78. Girl/MVI_3966.MOV,78. Girl,train,People_4of5.zip,People/78. Girl/MVI_3966.MOV,14694540,14489685
+People/77. Boy/MVI_4110.MOV,77. Boy,train,People_4of5.zip,People/77. Boy/MVI_4110.MOV,14273172,14091504
+People/78. Girl/MVI_3967.MOV,78. Girl,train,People_4of5.zip,People/78. Girl/MVI_3967.MOV,16378476,16123716
+People/77. Boy/MVI_5132.MOV,77. Boy,train,People_4of5.zip,People/77. Boy/MVI_5132.MOV,13378352,12941182
+People/77. Boy/MVI_4983.MOV,77. Boy,train,People_4of5.zip,People/77. Boy/MVI_4983.MOV,11179388,10792745
+People/77. Boy/MVI_3964.MOV,77. Boy,train,People_4of5.zip,People/77. Boy/MVI_3964.MOV,14870688,14684925
+People/78. Girl/MVI_5135.MOV,78. Girl,train,People_4of5.zip,People/78. Girl/MVI_5135.MOV,12302364,11930996
+People/78. Girl/MVI_4113.MOV,78. Girl,train,People_4of5.zip,People/78. Girl/MVI_4113.MOV,11511376,11321410
+People/78. Girl/MVI_3819.MOV,78. Girl,train,People_4of5.zip,People/78. Girl/MVI_3819.MOV,12549572,12352392
+People/77. Boy/MVI_3963.MOV,77. Boy,train,People_4of5.zip,People/77. Boy/MVI_3963.MOV,17832960,17630522
+People/78. Girl/MVI_4984.MOV,78. Girl,train,People_4of5.zip,People/78. Girl/MVI_4984.MOV,10727152,10376543
+People/77. Boy/MVI_4242.MOV,77. Boy,train,People_4of5.zip,People/77. Boy/MVI_4242.MOV,13889140,13683560
+People/78. Girl/MVI_5289.MOV,78. Girl,train,People_4of5.zip,People/78. Girl/MVI_5289.MOV,10554228,10181095
+People/78. Girl/MVI_5137.MOV,78. Girl,train,People_4of5.zip,People/78. Girl/MVI_5137.MOV,13148864,12746228
+People/78. Girl/MVI_5290.MOV,78. Girl,train,People_4of5.zip,People/78. Girl/MVI_5290.MOV,12368104,11957041
+People/78. Girl/MVI_4114.MOV,78. Girl,train,People_4of5.zip,People/78. Girl/MVI_4114.MOV,14100380,13858561
+People/77. Boy/MVI_4109.MOV,77. Boy,train,People_4of5.zip,People/77. Boy/MVI_4109.MOV,15646512,15453674
+People/77. Boy/MVI_4112.MOV,77. Boy,train,People_4of5.zip,People/77. Boy/MVI_4112.MOV,14279524,14064285
+People/77. Boy/MVI_5133.MOV,77. Boy,train,People_4of5.zip,People/77. Boy/MVI_5133.MOV,13134812,12700936
+People/78. Girl/MVI_4115.MOV,78. Girl,validation,People_4of5.zip,People/78. Girl/MVI_4115.MOV,20121800,19862286
+People/78. Girl/MVI_4986.MOV,78. Girl,validation,People_4of5.zip,People/78. Girl/MVI_4986.MOV,9765436,9413982
+People/77. Boy/MVI_3962.MOV,77. Boy,validation,People_4of5.zip,People/77. Boy/MVI_3962.MOV,15741428,15552366
+People/77. Boy/MVI_3815.MOV,77. Boy,validation,People_4of5.zip,People/77. Boy/MVI_3815.MOV,12814884,12630517
+People/77. Boy/MVI_4111.MOV,77. Boy,test,People_4of5.zip,People/77. Boy/MVI_4111.MOV,13676556,13491011
+People/78. Girl/MVI_4985.MOV,78. Girl,test,People_4of5.zip,People/78. Girl/MVI_4985.MOV,10311812,9957655
+People/77. Boy/MVI_5134.MOV,77. Boy,test,People_4of5.zip,People/77. Boy/MVI_5134.MOV,13572608,13130829
+People/77. Boy/MVI_8644.MP4,77. Boy,test,People_4of5.zip,People/77. Boy/MVI_8644.MP4,10571540,10482813
+People/78. Girl/MVI_5136.MOV,78. Girl,test,People_4of5.zip,People/78. Girl/MVI_5136.MOV,11347112,10959378
+People/77. Boy/MVI_5287.MOV,77. Boy,test,People_4of5.zip,People/77. Boy/MVI_5287.MOV,11306404,10922311
+Places/19. House/MVI_3515.MOV,19. House,train,Places_1of4.zip,Places/19. House/MVI_3515.MOV,9860476,9709166
+Places/19. House/MVI_3436.MOV,19. House,train,Places_1of4.zip,Places/19. House/MVI_3436.MOV,14082828,13874083
+Places/19. House/MVI_3268.MOV,19. House,train,Places_1of4.zip,Places/19. House/MVI_3268.MOV,16329360,16107715
+Places/19. House/MVI_3349.MOV,19. House,train,Places_1of4.zip,Places/19. House/MVI_3349.MOV,14816236,14596734
+Places/19. House/MVI_3350.MOV,19. House,train,Places_1of4.zip,Places/19. House/MVI_3350.MOV,11981940,11779496
+Places/19. House/MVI_3594.MOV,19. House,train,Places_1of4.zip,Places/19. House/MVI_3594.MOV,12505672,12339763
+Places/19. House/MVI_3516.MOV,19. House,train,Places_1of4.zip,Places/19. House/MVI_3516.MOV,10598160,10437008
+Places/19. House/MVI_3351.MOV,19. House,train,Places_1of4.zip,Places/19. House/MVI_3351.MOV,12827924,12620220
+Places/19. House/MVI_3438.MOV,19. House,train,Places_1of4.zip,Places/19. House/MVI_3438.MOV,12656516,12447462
+Places/19. House/MVI_3595.MOV,19. House,train,Places_1of4.zip,Places/19. House/MVI_3595.MOV,12748360,12573684
+Places/19. House/MVI_3352.MOV,19. House,train,Places_1of4.zip,Places/19. House/MVI_3352.MOV,12325624,12132211
+Places/19. House/MVI_3593.MOV,19. House,train,Places_1of4.zip,Places/19. House/MVI_3593.MOV,14008792,13834872
+Places/19. House/MVI_3513.MOV,19. House,train,Places_1of4.zip,Places/19. House/MVI_3513.MOV,11878620,11720027
+Places/19. House/MVI_3435.MOV,19. House,train,Places_1of4.zip,Places/19. House/MVI_3435.MOV,14232964,14028551
+Places/19. House/MVI_3270.MOV,19. House,train,Places_1of4.zip,Places/19. House/MVI_3270.MOV,16213628,16011439
+Places/19. House/MVI_3596.MOV,19. House,train,Places_1of4.zip,Places/19. House/MVI_3596.MOV,11896228,11731316
+Places/19. House/MVI_3267.MOV,19. House,train,Places_1of4.zip,Places/19. House/MVI_3267.MOV,17041432,16816742
+Places/19. House/MVI_3437.MOV,19. House,train,Places_1of4.zip,Places/19. House/MVI_3437.MOV,14704088,14483193
+Places/19. House/MVI_3514.MOV,19. House,validation,Places_1of4.zip,Places/19. House/MVI_3514.MOV,10604240,10444236
+Places/19. House/MVI_3269.MOV,19. House,validation,Places_1of4.zip,Places/19. House/MVI_3269.MOV,13137268,12915124
+Places/23. Court/MVI_3612.MOV,23. Court,train,Places_2of4.zip,Places/23. Court/MVI_3612.MOV,13503752,13313570
+Places/23. Court/MVI_3531.MOV,23. Court,train,Places_2of4.zip,Places/23. Court/MVI_3531.MOV,15762364,15566741
+Places/23. Court/MVI_3610.MOV,23. Court,train,Places_2of4.zip,Places/23. Court/MVI_3610.MOV,12444976,12281980
+Places/23. Court/MVI_3452.MOV,23. Court,train,Places_2of4.zip,Places/23. Court/MVI_3452.MOV,15012196,14801242
+Places/23. Court/MVI_3366.MOV,23. Court,train,Places_2of4.zip,Places/23. Court/MVI_3366.MOV,13571648,13394568
+Places/23. Court/MVI_3453.MOV,23. Court,train,Places_2of4.zip,Places/23. Court/MVI_3453.MOV,12697832,12525046
+Places/23. Court/MVI_3534.MOV,23. Court,train,Places_2of4.zip,Places/23. Court/MVI_3534.MOV,13360984,13175865
+Places/23. Court/MVI_3609.MOV,23. Court,train,Places_2of4.zip,Places/23. Court/MVI_3609.MOV,13672100,13500646
+Places/23. Court/MVI_3367.MOV,23. Court,train,Places_2of4.zip,Places/23. Court/MVI_3367.MOV,15463504,15284993
+Places/23. Court/MVI_3455.MOV,23. Court,train,Places_2of4.zip,Places/23. Court/MVI_3455.MOV,12950828,12769794
+Places/23. Court/MVI_3533.MOV,23. Court,train,Places_2of4.zip,Places/23. Court/MVI_3533.MOV,12185208,12013580
+Places/23. Court/MVI_3370.MOV,23. Court,train,Places_2of4.zip,Places/23. Court/MVI_3370.MOV,18260800,18030755
+Places/23. Court/MVI_3454.MOV,23. Court,train,Places_2of4.zip,Places/23. Court/MVI_3454.MOV,12901044,12726754
+Places/23. Court/MVI_3287.MOV,23. Court,train,Places_2of4.zip,Places/23. Court/MVI_3287.MOV,18434120,18226760
+Places/23. Court/MVI_3285.MOV,23. Court,train,Places_2of4.zip,Places/23. Court/MVI_3285.MOV,14788840,14607068
+Places/23. Court/MVI_3284.MOV,23. Court,validation,Places_2of4.zip,Places/23. Court/MVI_3284.MOV,16220848,16013807
+Places/23. Court/MVI_3532.MOV,23. Court,validation,Places_2of4.zip,Places/23. Court/MVI_3532.MOV,12527784,12358147
+Places/23. Court/MVI_3365.MOV,23. Court,test,Places_2of4.zip,Places/23. Court/MVI_3365.MOV,19593672,19369970
+Places/23. Court/MVI_3286.MOV,23. Court,test,Places_2of4.zip,Places/23. Court/MVI_3286.MOV,14661176,14484243
+Places/23. Court/MVI_3611.MOV,23. Court,test,Places_2of4.zip,Places/23. Court/MVI_3611.MOV,13054008,12878650
+Places/28. Store or Shop/MVI_3308.MOV,28. Store or Shop,train,Places_3of4.zip,Places/28. Store or Shop/MVI_3308.MOV,13783320,13620748
+Places/28. Store or Shop/MVI_3310.MOV,28. Store or Shop,train,Places_3of4.zip,Places/28. Store or Shop/MVI_3310.MOV,12659528,12496124
+Places/28. Store or Shop/MVI_3385.MOV,28. Store or Shop,train,Places_3of4.zip,Places/28. Store or Shop/MVI_3385.MOV,14473164,14278027
+Places/28. Store or Shop/MVI_3386.MOV,28. Store or Shop,train,Places_3of4.zip,Places/28. Store or Shop/MVI_3386.MOV,13182376,12981079
+Places/28. Store or Shop/MVI_3635.MOV,28. Store or Shop,train,Places_3of4.zip,Places/28. Store or Shop/MVI_3635.MOV,11587228,11410961
+Places/28. Store or Shop/MVI_3474.MOV,28. Store or Shop,train,Places_3of4.zip,Places/28. Store or Shop/MVI_3474.MOV,9636444,9494950
+Places/28. Store or Shop/MVI_3387.MOV,28. Store or Shop,train,Places_3of4.zip,Places/28. Store or Shop/MVI_3387.MOV,11614732,11441125
+Places/28. Store or Shop/MVI_3555.MOV,28. Store or Shop,train,Places_3of4.zip,Places/28. Store or Shop/MVI_3555.MOV,11528792,11371339
+Places/28. Store or Shop/MVI_3632.MOV,28. Store or Shop,train,Places_3of4.zip,Places/28. Store or Shop/MVI_3632.MOV,11959452,11783738
+Places/28. Store or Shop/MVI_3309.MOV,28. Store or Shop,train,Places_3of4.zip,Places/28. Store or Shop/MVI_3309.MOV,14235588,14058478
+Places/28. Store or Shop/MVI_3475.MOV,28. Store or Shop,train,Places_3of4.zip,Places/28. Store or Shop/MVI_3475.MOV,9894440,9741762
+Places/28. Store or Shop/MVI_3473.MOV,28. Store or Shop,train,Places_3of4.zip,Places/28. Store or Shop/MVI_3473.MOV,9190848,9048692
+Places/28. Store or Shop/MVI_3554.MOV,28. Store or Shop,train,Places_3of4.zip,Places/28. Store or Shop/MVI_3554.MOV,12578108,12409678
+Places/28. Store or Shop/MVI_3553.MOV,28. Store or Shop,train,Places_3of4.zip,Places/28. Store or Shop/MVI_3553.MOV,10922488,10764999
+Places/28. Store or Shop/MVI_3633.MOV,28. Store or Shop,validation,Places_3of4.zip,Places/28. Store or Shop/MVI_3633.MOV,10836728,10677293
+Places/28. Store or Shop/MVI_3307.MOV,28. Store or Shop,validation,Places_3of4.zip,Places/28. Store or Shop/MVI_3307.MOV,13236148,13073660
+Places/28. Store or Shop/MVI_3384.MOV,28. Store or Shop,test,Places_3of4.zip,Places/28. Store or Shop/MVI_3384.MOV,13907932,13716073
+Places/28. Store or Shop/MVI_3552.MOV,28. Store or Shop,test,Places_3of4.zip,Places/28. Store or Shop/MVI_3552.MOV,10170040,10001960
+Places/28. Store or Shop/MVI_3472.MOV,28. Store or Shop,test,Places_3of4.zip,Places/28. Store or Shop/MVI_3472.MOV,10826248,10659654
+Places/28. Store or Shop/MVI_3634.MOV,28. Store or Shop,test,Places_3of4.zip,Places/28. Store or Shop/MVI_3634.MOV,11108652,10939602
+Places/35. Bank/MVI_3502.MOV,35. Bank,train,Places_4of4.zip,Places/35. Bank/MVI_3502.MOV,10141040,9992606
+Places/35. Bank/MVI_3337.MOV,35. Bank,train,Places_4of4.zip,Places/35. Bank/MVI_3337.MOV,13960188,13751091
+Places/35. Bank/MVI_3583.MOV,35. Bank,train,Places_4of4.zip,Places/35. Bank/MVI_3583.MOV,9935384,9743639
+Places/35. Bank/MVI_3664.MOV,35. Bank,train,Places_4of4.zip,Places/35. Bank/MVI_3664.MOV,10373012,10218838
+Places/35. Bank/MVI_3336.MOV,35. Bank,train,Places_4of4.zip,Places/35. Bank/MVI_3336.MOV,14020016,13818697
+Places/35. Bank/MVI_3423.MOV,35. Bank,train,Places_4of4.zip,Places/35. Bank/MVI_3423.MOV,15657536,15458551
+Places/35. Bank/MVI_3422.MOV,35. Bank,train,Places_4of4.zip,Places/35. Bank/MVI_3422.MOV,13104828,12910047
+Places/35. Bank/MVI_3501.MOV,35. Bank,train,Places_4of4.zip,Places/35. Bank/MVI_3501.MOV,8656344,8515189
+Places/35. Bank/MVI_3582.MOV,35. Bank,train,Places_4of4.zip,Places/35. Bank/MVI_3582.MOV,11325724,11122915
+Places/35. Bank/MVI_3662.MOV,35. Bank,train,Places_4of4.zip,Places/35. Bank/MVI_3662.MOV,9505632,9356006
+Places/35. Bank/MVI_3500.MOV,35. Bank,train,Places_4of4.zip,Places/35. Bank/MVI_3500.MOV,9294640,9143699
+Places/35. Bank/MVI_3663.MOV,35. Bank,train,Places_4of4.zip,Places/35. Bank/MVI_3663.MOV,9725196,9577776
+Places/35. Bank/MVI_3421.MOV,35. Bank,validation,Places_4of4.zip,Places/35. Bank/MVI_3421.MOV,13116484,12902984
+Places/35. Bank/MVI_3661.MOV,35. Bank,validation,Places_4of4.zip,Places/35. Bank/MVI_3661.MOV,9749332,9608990
+Places/35. Bank/MVI_3584.MOV,35. Bank,test,Places_4of4.zip,Places/35. Bank/MVI_3584.MOV,11180388,11000504
+Places/35. Bank/MVI_3419.MOV,35. Bank,test,Places_4of4.zip,Places/35. Bank/MVI_3419.MOV,18538896,18328310
+Places/35. Bank/MVI_3335.MOV,35. Bank,test,Places_4of4.zip,Places/35. Bank/MVI_3335.MOV,16604632,16420065
+Places/35. Bank/MVI_3338.MOV,35. Bank,test,Places_4of4.zip,Places/35. Bank/MVI_3338.MOV,14079060,13896364
+Places/35. Bank/MVI_3503.MOV,35. Bank,test,Places_4of4.zip,Places/35. Bank/MVI_3503.MOV,9506632,9362209
+Places/35. Bank/MVI_3581.MOV,35. Bank,test,Places_4of4.zip,Places/35. Bank/MVI_3581.MOV,11122568,10940391
+Pronouns/44. it/MVI_0014.MOV,44. it,train,Pronouns_1of2.zip,Pronouns/44. it/MVI_0014.MOV,17450076,17206055
+Pronouns/40. I/MVI_0066.MOV,40. I,train,Pronouns_1of2.zip,Pronouns/40. I/MVI_0066.MOV,14462284,14013354
+Pronouns/40. I/MVI_9919.MOV,40. I,train,Pronouns_1of2.zip,Pronouns/40. I/MVI_9919.MOV,17563676,17362554
+Pronouns/40. I/MVI_9879.MOV,40. I,train,Pronouns_1of2.zip,Pronouns/40. I/MVI_9879.MOV,11696108,11315705
+Pronouns/40. I/MVI_9878.MOV,40. I,train,Pronouns_1of2.zip,Pronouns/40. I/MVI_9878.MOV,10635184,10332678
+Pronouns/44. it/MVI_9898.MOV,44. it,train,Pronouns_1of2.zip,Pronouns/44. it/MVI_9898.MOV,9952116,9613832
+Pronouns/44. it/MVI_0078.MOV,44. it,train,Pronouns_1of2.zip,Pronouns/44. it/MVI_0078.MOV,12755192,12361548
+Pronouns/40. I/MVI_0001.MOV,40. I,train,Pronouns_1of2.zip,Pronouns/40. I/MVI_0001.MOV,14578904,14396239
+Pronouns/44. it/MVI_9938.MOV,44. it,train,Pronouns_1of2.zip,Pronouns/44. it/MVI_9938.MOV,14803120,14545534
+Pronouns/44. it/MVI_0013.MOV,44. it,train,Pronouns_1of2.zip,Pronouns/44. it/MVI_0013.MOV,14465948,14229555
+Pronouns/44. it/MVI_9970.MOV,44. it,train,Pronouns_1of2.zip,Pronouns/44. it/MVI_9970.MOV,10439376,10093595
+Pronouns/40. I/MVI_0065.MOV,40. I,train,Pronouns_1of2.zip,Pronouns/40. I/MVI_0065.MOV,15962856,15487594
+Pronouns/44. it/MVI_0016.MOV,44. it,train,Pronouns_1of2.zip,Pronouns/44. it/MVI_0016.MOV,15509416,15300796
+Pronouns/40. I/MVI_9920.MOV,40. I,train,Pronouns_1of2.zip,Pronouns/40. I/MVI_9920.MOV,17267244,17079449
+Pronouns/40. I/MVI_9881.MOV,40. I,train,Pronouns_1of2.zip,Pronouns/40. I/MVI_9881.MOV,10934360,10579742
+Pronouns/40. I/MVI_9995.MOV,40. I,train,Pronouns_1of2.zip,Pronouns/40. I/MVI_9995.MOV,16712744,16502673
+Pronouns/44. it/MVI_9897.MOV,44. it,train,Pronouns_1of2.zip,Pronouns/44. it/MVI_9897.MOV,9540316,9227359
+Pronouns/40. I/MVI_9959.MOV,40. I,train,Pronouns_1of2.zip,Pronouns/40. I/MVI_9959.MOV,11008764,10664406
+Pronouns/40. I/MVI_0012.MOV,40. I,train,Pronouns_1of2.zip,Pronouns/40. I/MVI_0012.MOV,9956468,9606266
+Pronouns/44. it/MVI_9936.MOV,44. it,train,Pronouns_1of2.zip,Pronouns/44. it/MVI_9936.MOV,16022332,15822294
+Pronouns/40. I/MVI_9958.MOV,40. I,train,Pronouns_1of2.zip,Pronouns/40. I/MVI_9958.MOV,10286140,9960530
+Pronouns/40. I/MVI_9918.MOV,40. I,train,Pronouns_1of2.zip,Pronouns/40. I/MVI_9918.MOV,18066204,17848650
+Pronouns/40. I/MVI_0013.MOV,40. I,train,Pronouns_1of2.zip,Pronouns/40. I/MVI_0013.MOV,9554464,9231139
+Pronouns/40. I/MVI_9957.MOV,40. I,train,Pronouns_1of2.zip,Pronouns/40. I/MVI_9957.MOV,10085964,9745868
+Pronouns/44. it/MVI_0025.MOV,44. it,train,Pronouns_1of2.zip,Pronouns/44. it/MVI_0025.MOV,9110468,8822069
+Pronouns/40. I/MVI_0002.MOV,40. I,train,Pronouns_1of2.zip,Pronouns/40. I/MVI_0002.MOV,20061556,19835193
+Pronouns/44. it/MVI_9937.MOV,44. it,train,Pronouns_1of2.zip,Pronouns/44. it/MVI_9937.MOV,18993472,18756178
+Pronouns/40. I/MVI_9922.MOV,40. I,validation,Pronouns_1of2.zip,Pronouns/40. I/MVI_9922.MOV,14662612,14499412
+Pronouns/40. I/MVI_0003.MOV,40. I,validation,Pronouns_1of2.zip,Pronouns/40. I/MVI_0003.MOV,11685924,11514967
+Pronouns/44. it/MVI_9939.MOV,44. it,validation,Pronouns_1of2.zip,Pronouns/44. it/MVI_9939.MOV,16217908,15993833
+Pronouns/40. I/MVI_0014.MOV,40. I,test,Pronouns_1of2.zip,Pronouns/40. I/MVI_0014.MOV,10015628,9689997
+Pronouns/40. I/MVI_9880.MOV,40. I,test,Pronouns_1of2.zip,Pronouns/40. I/MVI_9880.MOV,11924548,11568828
+Pronouns/44. it/MVI_9969.MOV,44. it,test,Pronouns_1of2.zip,Pronouns/44. it/MVI_9969.MOV,9579744,9268677
+Pronouns/44. it/MVI_9971.MOV,44. it,test,Pronouns_1of2.zip,Pronouns/44. it/MVI_9971.MOV,10211768,9841433
+Pronouns/44. it/MVI_9900.MOV,44. it,test,Pronouns_1of2.zip,Pronouns/44. it/MVI_9900.MOV,11027576,10673326
+Pronouns/44. it/MVI_9899.MOV,44. it,test,Pronouns_1of2.zip,Pronouns/44. it/MVI_9899.MOV,9599264,9339845
+Pronouns/44. it/MVI_0076.MOV,44. it,test,Pronouns_1of2.zip,Pronouns/44. it/MVI_0076.MOV,13677300,13258260
+Pronouns/44. it/MVI_0024.MOV,44. it,test,Pronouns_1of2.zip,Pronouns/44. it/MVI_0024.MOV,9660976,9356495
+Pronouns/44. it/MVI_0077.MOV,44. it,test,Pronouns_1of2.zip,Pronouns/44. it/MVI_0077.MOV,15327436,14870212
+Pronouns/40. I/MVI_0064.MOV,40. I,test,Pronouns_1of2.zip,Pronouns/40. I/MVI_0064.MOV,14382612,13969435
+Pronouns/44. it/MVI_0015.MOV,44. it,test,Pronouns_1of2.zip,Pronouns/44. it/MVI_0015.MOV,15839456,15643940
+Pronouns/44. it/MVI_0026.MOV,44. it,test,Pronouns_1of2.zip,Pronouns/44. it/MVI_0026.MOV,9594284,9287078
+Pronouns/46. you (plural)/MVI_0083.MOV,46. you (plural),train,Pronouns_2of2.zip,Pronouns/46. you (plural)/MVI_0083.MOV,17630736,17109963
+Pronouns/46. you (plural)/MVI_9947.MOV,46. you (plural),train,Pronouns_2of2.zip,Pronouns/46. you (plural)/MVI_9947.MOV,13826456,13606714
+Pronouns/46. you (plural)/MVI_9976.MOV,46. you (plural),train,Pronouns_2of2.zip,Pronouns/46. you (plural)/MVI_9976.MOV,16225196,15716522
+Pronouns/46. you (plural)/MVI_9909.MOV,46. you (plural),train,Pronouns_2of2.zip,Pronouns/46. you (plural)/MVI_9909.MOV,12701436,12325796
+Pronouns/46. you (plural)/MVI_0022.MOV,46. you (plural),train,Pronouns_2of2.zip,Pronouns/46. you (plural)/MVI_0022.MOV,18404240,18170054
+Pronouns/46. you (plural)/MVI_9946.MOV,46. you (plural),train,Pronouns_2of2.zip,Pronouns/46. you (plural)/MVI_9946.MOV,18901940,18615423
+Pronouns/46. you (plural)/MVI_0021.MOV,46. you (plural),train,Pronouns_2of2.zip,Pronouns/46. you (plural)/MVI_0021.MOV,16977264,16767498
+Pronouns/46. you (plural)/MVI_0082.MOV,46. you (plural),train,Pronouns_2of2.zip,Pronouns/46. you (plural)/MVI_0082.MOV,15803492,15339324
+Pronouns/46. you (plural)/MVI_9977.MOV,46. you (plural),train,Pronouns_2of2.zip,Pronouns/46. you (plural)/MVI_9977.MOV,17667540,17155485
+Pronouns/46. you (plural)/MVI_0031.MOV,46. you (plural),train,Pronouns_2of2.zip,Pronouns/46. you (plural)/MVI_0031.MOV,13909824,13612768
+Pronouns/46. you (plural)/MVI_9908.MOV,46. you (plural),train,Pronouns_2of2.zip,Pronouns/46. you (plural)/MVI_9908.MOV,11417224,11059358
+Pronouns/46. you (plural)/MVI_9975.MOV,46. you (plural),train,Pronouns_2of2.zip,Pronouns/46. you (plural)/MVI_9975.MOV,16233448,15765267
+Pronouns/46. you (plural)/MVI_0084.MOV,46. you (plural),train,Pronouns_2of2.zip,Pronouns/46. you (plural)/MVI_0084.MOV,16092048,15634899
+Pronouns/46. you (plural)/MVI_0030.MOV,46. you (plural),train,Pronouns_2of2.zip,Pronouns/46. you (plural)/MVI_0030.MOV,13793892,13403144
+Pronouns/46. you (plural)/MVI_0023.MOV,46. you (plural),train,Pronouns_2of2.zip,Pronouns/46. you (plural)/MVI_0023.MOV,20330472,20097749
+Pronouns/46. you (plural)/MVI_0024.MOV,46. you (plural),train,Pronouns_2of2.zip,Pronouns/46. you (plural)/MVI_0024.MOV,16231512,16026471
+Pronouns/46. you (plural)/MVI_0032.MOV,46. you (plural),validation,Pronouns_2of2.zip,Pronouns/46. you (plural)/MVI_0032.MOV,12685680,12340440
+Pronouns/46. you (plural)/MVI_9945.MOV,46. you (plural),validation,Pronouns_2of2.zip,Pronouns/46. you (plural)/MVI_9945.MOV,15634960,15395552
+Pronouns/46. you (plural)/MVI_9948.MOV,46. you (plural),test,Pronouns_2of2.zip,Pronouns/46. you (plural)/MVI_9948.MOV,20237944,19946854
+Pronouns/46. you (plural)/MVI_9907.MOV,46. you (plural),test,Pronouns_2of2.zip,Pronouns/46. you (plural)/MVI_9907.MOV,11775552,11430248
+Pronouns/46. you (plural)/MVI_9905.MOV,46. you (plural),test,Pronouns_2of2.zip,Pronouns/46. you (plural)/MVI_9905.MOV,12458360,12128811
+Seasons/64. Fall/MVI_4580.MOV,64. Fall,train,Seasons_1of1.zip,Seasons/64. Fall/MVI_4580.MOV,13211732,13035386
+Seasons/64. Fall/MVI_5436.MOV,64. Fall,train,Seasons_1of1.zip,Seasons/64. Fall/MVI_5436.MOV,11261092,10917236
+Seasons/61. Summer/MVI_5424.MOV,61. Summer,train,Seasons_1of1.zip,Seasons/61. Summer/MVI_5424.MOV,12623840,12223041
+Seasons/64. Fall/MVI_9135.MP4,64. Fall,train,Seasons_1of1.zip,Seasons/64. Fall/MVI_9135.MP4,10722092,10632659
+Seasons/61. Summer/MVI_9124.MP4,61. Summer,train,Seasons_1of1.zip,Seasons/61. Summer/MVI_9124.MP4,11225409,11135800
+Seasons/61. Summer/MVI_5420.MOV,61. Summer,train,Seasons_1of1.zip,Seasons/61. Summer/MVI_5420.MOV,13999616,13590858
+Seasons/61. Summer/MVI_9123.MP4,61. Summer,train,Seasons_1of1.zip,Seasons/61. Summer/MVI_9123.MP4,10700954,10611347
+Seasons/61. Summer/MVI_4565.MOV,61. Summer,train,Seasons_1of1.zip,Seasons/61. Summer/MVI_4565.MOV,17472192,17266611
+Seasons/64. Fall/MVI_4579.MOV,64. Fall,train,Seasons_1of1.zip,Seasons/64. Fall/MVI_4579.MOV,14206712,14037408
+Seasons/64. Fall/MVI_4577.MOV,64. Fall,train,Seasons_1of1.zip,Seasons/64. Fall/MVI_4577.MOV,15925844,15717033
+Seasons/64. Fall/MVI_4999.MOV,64. Fall,train,Seasons_1of1.zip,Seasons/64. Fall/MVI_4999.MOV,9241536,9094563
+Seasons/64. Fall/MVI_5001.MOV,64. Fall,train,Seasons_1of1.zip,Seasons/64. Fall/MVI_5001.MOV,8835488,8694099
+Seasons/61. Summer/MVI_5421.MOV,61. Summer,train,Seasons_1of1.zip,Seasons/61. Summer/MVI_5421.MOV,15396808,14978155
+Seasons/64. Fall/MVI_5434.MOV,64. Fall,train,Seasons_1of1.zip,Seasons/64. Fall/MVI_5434.MOV,11435848,11099363
+Seasons/61. Summer/MVI_4566.MOV,61. Summer,train,Seasons_1of1.zip,Seasons/61. Summer/MVI_4566.MOV,16931596,16737441
+Seasons/61. Summer/MVI_4567.MOV,61. Summer,train,Seasons_1of1.zip,Seasons/61. Summer/MVI_4567.MOV,15010632,14794122
+Seasons/61. Summer/MVI_4990.MOV,61. Summer,train,Seasons_1of1.zip,Seasons/61. Summer/MVI_4990.MOV,13732116,13559077
+Seasons/64. Fall/MVI_9133.MP4,64. Fall,train,Seasons_1of1.zip,Seasons/64. Fall/MVI_9133.MP4,11483302,11393872
+Seasons/64. Fall/MVI_9134.MP4,64. Fall,train,Seasons_1of1.zip,Seasons/64. Fall/MVI_9134.MP4,11487523,11398016
+Seasons/61. Summer/MVI_4992.MOV,61. Summer,train,Seasons_1of1.zip,Seasons/61. Summer/MVI_4992.MOV,13038420,12857473
+Seasons/64. Fall/MVI_5000.MOV,64. Fall,train,Seasons_1of1.zip,Seasons/64. Fall/MVI_5000.MOV,7966980,7833876
+Seasons/61. Summer/MVI_5422.MOV,61. Summer,validation,Seasons_1of1.zip,Seasons/61. Summer/MVI_5422.MOV,12614588,12229803
+Seasons/64. Fall/MVI_5433.MOV,64. Fall,validation,Seasons_1of1.zip,Seasons/64. Fall/MVI_5433.MOV,11900828,11518623
+Seasons/64. Fall/MVI_5435.MOV,64. Fall,test,Seasons_1of1.zip,Seasons/64. Fall/MVI_5435.MOV,12797472,12449865
+Seasons/61. Summer/MVI_4991.MOV,61. Summer,test,Seasons_1of1.zip,Seasons/61. Summer/MVI_4991.MOV,13314624,13152245
+Seasons/61. Summer/MVI_9122.MP4,61. Summer,test,Seasons_1of1.zip,Seasons/61. Summer/MVI_9122.MP4,11321606,11232146
+Seasons/61. Summer/MVI_4568.MOV,61. Summer,test,Seasons_1of1.zip,Seasons/61. Summer/MVI_4568.MOV,18108356,17867994
+Seasons/64. Fall/MVI_4578.MOV,64. Fall,test,Seasons_1of1.zip,Seasons/64. Fall/MVI_4578.MOV,12636712,12469183
+Seasons/64. Fall/MVI_9132.MP4,64. Fall,test,Seasons_1of1.zip,Seasons/64. Fall/MVI_9132.MP4,10357983,10268697
+Society/2. Death/MVI_4257.MOV,2. Death,train,Society_1of3.zip,Society/2. Death/MVI_4257.MOV,26040812,25775999
+Society/2. Death/MVI_8932.MP4,2. Death,train,Society_1of3.zip,Society/2. Death/MVI_8932.MP4,10938512,10849985
+Society/2. Death/MVI_8661.MP4,2. Death,train,Society_1of3.zip,Society/2. Death/MVI_8661.MP4,14114213,14023915
+Society/2. Death/MVI_8664.MP4,2. Death,train,Society_1of3.zip,Society/2. Death/MVI_8664.MP4,14113542,14023233
+Society/2. Death/MVI_8662.MP4,2. Death,train,Society_1of3.zip,Society/2. Death/MVI_8662.MP4,12473569,12383441
+Society/2. Death/MVI_4802.MOV,2. Death,train,Society_1of3.zip,Society/2. Death/MVI_4802.MOV,13156056,12952253
+Society/2. Death/MVI_4258.MOV,2. Death,train,Society_1of3.zip,Society/2. Death/MVI_4258.MOV,13010464,12841973
+Society/2. Death/MVI_8930.MP4,2. Death,train,Society_1of3.zip,Society/2. Death/MVI_8930.MP4,10320524,10232200
+Society/2. Death/MVI_8663.MP4,2. Death,validation,Society_1of3.zip,Society/2. Death/MVI_8663.MP4,13408294,13318317
+Society/2. Death/MVI_4255.MOV,2. Death,test,Society_1of3.zip,Society/2. Death/MVI_4255.MOV,13722272,13513621
+Society/2. Death/MVI_8931.MP4,2. Death,test,Society_1of3.zip,Society/2. Death/MVI_8931.MP4,10568710,10480317
+Society/2. Death/MVI_4801.MOV,2. Death,test,Society_1of3.zip,Society/2. Death/MVI_4801.MOV,15397144,15180331
+Society/2. Death/MVI_4256.MOV,2. Death,test,Society_1of3.zip,Society/2. Death/MVI_4256.MOV,12811456,12630290
+Society/2. Death/MVI_4800.MOV,2. Death,test,Society_1of3.zip,Society/2. Death/MVI_4800.MOV,13381988,13193148
+Society/14. Election/MVI_4307.MOV,14. Election,train,Society_2of3.zip,Society/14. Election/MVI_4307.MOV,16107088,15909559
+Society/14. Election/MVI_8711.MP4,14. Election,train,Society_2of3.zip,Society/14. Election/MVI_8711.MP4,11874766,11784832
+Society/14. Election/MVI_4839.MOV,14. Election,train,Society_2of3.zip,Society/14. Election/MVI_4839.MOV,15913116,15663371
+Society/14. Election/MVI_8713.MP4,14. Election,train,Society_2of3.zip,Society/14. Election/MVI_8713.MP4,10598062,10509429
+Society/14. Election/MVI_4840.MOV,14. Election,train,Society_2of3.zip,Society/14. Election/MVI_4840.MOV,13964520,13750007
+Society/14. Election/MVI_8968.MP4,14. Election,train,Society_2of3.zip,Society/14. Election/MVI_8968.MP4,11499692,11411135
+Society/14. Election/MVI_4305.MOV,14. Election,train,Society_2of3.zip,Society/14. Election/MVI_4305.MOV,18023944,17792088
+Society/14. Election/MVI_8710.MP4,14. Election,train,Society_2of3.zip,Society/14. Election/MVI_8710.MP4,11752035,11662275
+Society/14. Election/MVI_4304.MOV,14. Election,train,Society_2of3.zip,Society/14. Election/MVI_4304.MOV,16045616,15855107
+Society/14. Election/MVI_8712.MP4,14. Election,train,Society_2of3.zip,Society/14. Election/MVI_8712.MP4,12692808,12602945
+Society/14. Election/MVI_8969.MP4,14. Election,train,Society_2of3.zip,Society/14. Election/MVI_8969.MP4,10895378,10806964
+Society/14. Election/MVI_4306.MOV,14. Election,validation,Society_2of3.zip,Society/14. Election/MVI_4306.MOV,16459336,16264694
+Society/14. Election/MVI_4841.MOV,14. Election,test,Society_2of3.zip,Society/14. Election/MVI_4841.MOV,13329748,13118002
+Society/14. Election/MVI_8967.MP4,14. Election,test,Society_2of3.zip,Society/14. Election/MVI_8967.MP4,9739903,9651559

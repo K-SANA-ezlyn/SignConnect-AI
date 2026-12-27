@@ -1,0 +1,149 @@
+split_folder,label,sequence_count
+test,1. Dog,7
+test,1. loud,6
+test,11. Car,4
+test,14. Election,2
+test,16. train ticket,8
+test,2. Death,5
+test,2. quiet,3
+test,23. Court,3
+test,28. Store or Shop,4
+test,28. Window,3
+test,3. happy,3
+test,34. Pen,2
+test,35. Bank,6
+test,37. Hat,6
+test,4. Bird,1
+test,40. I,3
+test,40. Paint,3
+test,42. T-Shirt,3
+test,44. Shoes,4
+test,44. it,9
+test,46. you (plural),3
+test,47. Red,2
+test,48. Hello,7
+test,5. Cow,3
+test,51. Good Morning,4
+test,53. Fan,3
+test,54. Black,5
+test,54. Cell phone,4
+test,55. Thank you,7
+test,55. White,1
+test,61. Father,2
+test,61. Summer,3
+test,64. Fall,3
+test,66. Brother,5
+test,67. Monday,2
+test,77. Boy,4
+test,78. Girl,2
+test,78. Year,7
+test,78. long,6
+test,79. short,6
+test,83. big large,4
+test,84. Teacher,3
+test,84. small little,4
+test,86. Time,3
+test,87. hot,6
+test,91. Priest,1
+test,91. new,3
+test,94. good,3
+train,1. Dog,12
+train,1. loud,13
+train,11. Car,14
+train,14. Election,11
+train,16. train ticket,12
+train,19. House,18
+train,2. Death,8
+train,2. quiet,16
+train,23. Court,15
+train,28. Store or Shop,14
+train,28. Window,10
+train,3. happy,16
+train,34. Pen,11
+train,35. Bank,12
+train,37. Hat,13
+train,4. Bird,17
+train,40. I,16
+train,40. Paint,11
+train,42. T-Shirt,15
+train,44. Shoes,14
+train,44. it,11
+train,46. you (plural),16
+train,47. Red,16
+train,48. Hello,13
+train,5. Cow,16
+train,51. Good Morning,15
+train,53. Fan,11
+train,54. Black,14
+train,54. Cell phone,9
+train,55. Thank you,13
+train,55. White,17
+train,61. Father,16
+train,61. Summer,10
+train,64. Fall,11
+train,66. Brother,14
+train,67. Monday,11
+train,77. Boy,15
+train,78. Girl,16
+train,78. Year,7
+train,78. long,14
+train,79. short,13
+train,83. big large,15
+train,84. Teacher,10
+train,84. small little,15
+train,86. Time,11
+train,87. hot,14
+train,91. Priest,13
+train,91. new,16
+train,94. good,16
+train,97. dry,19
+validation,1. Dog,1
+validation,1. loud,2
+validation,11. Car,2
+validation,14. Election,1
+validation,16. train ticket,1
+validation,19. House,2
+validation,2. Death,1
+validation,2. quiet,2
+validation,23. Court,2
+validation,28. Store or Shop,2
+validation,28. Window,1
+validation,3. happy,2
+validation,34. Pen,1
+validation,35. Bank,2
+validation,37. Hat,1
+validation,4. Bird,2
+validation,40. I,2
+validation,40. Paint,1
+validation,42. T-Shirt,2
+validation,44. Shoes,2
+validation,44. it,1
+validation,46. you (plural),2
+validation,47. Red,2
+validation,48. Hello,1
+validation,5. Cow,2
+validation,51. Good Morning,2
+validation,53. Fan,1
+validation,54. Black,1
+validation,54. Cell phone,1
+validation,55. Thank you,1
+validation,55. White,2
+validation,61. Father,2
+validation,61. Summer,1
+validation,64. Fall,1
+validation,66. Brother,2
+validation,67. Monday,1
+validation,77. Boy,2
+validation,78. Girl,2
+validation,78. Year,1
+validation,78. long,1
+validation,79. short,2
+validation,83. big large,2
+validation,84. Teacher,1
+validation,84. small little,2
+validation,86. Time,1
+validation,87. hot,1
+validation,91. Priest,1
+validation,91. new,2
+validation,94. good,2
+validation,97. dry,2
