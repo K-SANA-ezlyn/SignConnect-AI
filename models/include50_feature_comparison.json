@@ -1,0 +1,22 @@
+{
+    "experiment": "INCLUDE-50 feature ablation",
+    "training_sequences": 675,
+    "validation_sequences": 77,
+    "test_set_used": false,
+    "classifier": "RBF SVM, C=1.0, class_weight=balanced",
+    "pooling": "temporal mean and standard deviation",
+    "results": [
+        {
+            "feature_configuration": "Full features (pose + face + hands + flags)",
+            "feature_dimensions": 3332,
+            "validation_accuracy": 0.37662337662337664,
+            "validation_macro_f1": 0.38376190476190475
+        },
+        {
+            "feature_configuration": "Pose + hands + presence flags (no face)",
+            "feature_dimensions": 524,
+            "validation_accuracy": 0.6753246753246753,
+            "validation_macro_f1": 0.6693333333333332
+        }
+    ]
+}
