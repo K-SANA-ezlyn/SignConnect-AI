@@ -1,0 +1,102 @@
+{
+    "experiment": "SVM regularization comparison",
+    "features": "pose + hands + presence flags",
+    "feature_dimensions": 524,
+    "training_sequences": 675,
+    "validation_sequences": 77,
+    "test_set_used": false,
+    "results": [
+        {
+            "C": 0.01,
+            "training_accuracy": 0.1037037037037037,
+            "training_macro_f1": 0.031582560520497065,
+            "validation_accuracy": 0.05194805194805195,
+            "validation_macro_f1": 0.0193955857385399,
+            "accuracy_gap": 0.05175565175565175,
+            "macro_f1_gap": 0.012186974781957165
+        },
+        {
+            "C": 0.1,
+            "training_accuracy": 0.1037037037037037,
+            "training_macro_f1": 0.031582560520497065,
+            "validation_accuracy": 0.05194805194805195,
+            "validation_macro_f1": 0.0193955857385399,
+            "accuracy_gap": 0.05175565175565175,
+            "macro_f1_gap": 0.012186974781957165
+        },
+        {
+            "C": 0.3,
+            "training_accuracy": 0.5303703703703704,
+            "training_macro_f1": 0.5160747852081907,
+            "validation_accuracy": 0.45454545454545453,
+            "validation_macro_f1": 0.3721884781884782,
+            "accuracy_gap": 0.07582491582491585,
+            "macro_f1_gap": 0.1438863070197125
+        },
+        {
+            "C": 1.0,
+            "training_accuracy": 0.8844444444444445,
+            "training_macro_f1": 0.889196372481806,
+            "validation_accuracy": 0.6753246753246753,
+            "validation_macro_f1": 0.6693333333333332,
+            "accuracy_gap": 0.20911976911976915,
+            "macro_f1_gap": 0.21986303914847283
+        },
+        {
+            "C": 3.0,
+            "training_accuracy": 0.9733333333333334,
+            "training_macro_f1": 0.9762456361158186,
+            "validation_accuracy": 0.7662337662337663,
+            "validation_macro_f1": 0.7979999999999998,
+            "accuracy_gap": 0.20709956709956712,
+            "macro_f1_gap": 0.17824563611581878
+        }
+    ],
+    "ranked_by_validation_macro_f1": [
+        {
+            "C": 3.0,
+            "training_accuracy": 0.9733333333333334,
+            "training_macro_f1": 0.9762456361158186,
+            "validation_accuracy": 0.7662337662337663,
+            "validation_macro_f1": 0.7979999999999998,
+            "accuracy_gap": 0.20709956709956712,
+            "macro_f1_gap": 0.17824563611581878
+        },
+        {
+            "C": 1.0,
+            "training_accuracy": 0.8844444444444445,
+            "training_macro_f1": 0.889196372481806,
+            "validation_accuracy": 0.6753246753246753,
+            "validation_macro_f1": 0.6693333333333332,
+            "accuracy_gap": 0.20911976911976915,
+            "macro_f1_gap": 0.21986303914847283
+        },
+        {
+            "C": 0.3,
+            "training_accuracy": 0.5303703703703704,
+            "training_macro_f1": 0.5160747852081907,
+            "validation_accuracy": 0.45454545454545453,
+            "validation_macro_f1": 0.3721884781884782,
+            "accuracy_gap": 0.07582491582491585,
+            "macro_f1_gap": 0.1438863070197125
+        },
+        {
+            "C": 0.01,
+            "training_accuracy": 0.1037037037037037,
+            "training_macro_f1": 0.031582560520497065,
+            "validation_accuracy": 0.05194805194805195,
+            "validation_macro_f1": 0.0193955857385399,
+            "accuracy_gap": 0.05175565175565175,
+            "macro_f1_gap": 0.012186974781957165
+        },
+        {
+            "C": 0.1,
+            "training_accuracy": 0.1037037037037037,
+            "training_macro_f1": 0.031582560520497065,
+            "validation_accuracy": 0.05194805194805195,
+            "validation_macro_f1": 0.0193955857385399,
+            "accuracy_gap": 0.05175565175565175,
+            "macro_f1_gap": 0.012186974781957165
+        }
+    ]
+}
