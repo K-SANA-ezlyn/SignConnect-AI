@@ -1,0 +1,405 @@
+{
+    "model": "INCLUDE-50 pose-and-hands SVM",
+    "feature_dimensions": 524,
+    "training_sequences": 675,
+    "validation_sequences": 77,
+    "training_accuracy": 0.8844444444444445,
+    "training_macro_f1": 0.889196372481806,
+    "validation_accuracy": 0.6753246753246753,
+    "validation_macro_f1": 0.6693333333333332,
+    "accuracy_gap": 0.20911976911976915,
+    "macro_f1_gap": 0.21986303914847283,
+    "validation_classification_report": {
+        "1. Dog": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 1.0
+        },
+        "1. loud": {
+            "precision": 0.25,
+            "recall": 0.5,
+            "f1-score": 0.3333333333333333,
+            "support": 2.0
+        },
+        "11. Car": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 2.0
+        },
+        "14. Election": {
+            "precision": 0.5,
+            "recall": 1.0,
+            "f1-score": 0.6666666666666666,
+            "support": 1.0
+        },
+        "16. train ticket": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 1.0
+        },
+        "19. House": {
+            "precision": 0.5,
+            "recall": 1.0,
+            "f1-score": 0.6666666666666666,
+            "support": 2.0
+        },
+        "2. Death": {
+            "precision": 0.5,
+            "recall": 1.0,
+            "f1-score": 0.6666666666666666,
+            "support": 1.0
+        },
+        "2. quiet": {
+            "precision": 0.6666666666666666,
+            "recall": 1.0,
+            "f1-score": 0.8,
+            "support": 2.0
+        },
+        "23. Court": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 2.0
+        },
+        "28. Store or Shop": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 2.0
+        },
+        "28. Window": {
+            "precision": 0.25,
+            "recall": 1.0,
+            "f1-score": 0.4,
+            "support": 1.0
+        },
+        "3. happy": {
+            "precision": 0.6666666666666666,
+            "recall": 1.0,
+            "f1-score": 0.8,
+            "support": 2.0
+        },
+        "34. Pen": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 1.0
+        },
+        "35. Bank": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 2.0
+        },
+        "37. Hat": {
+            "precision": 0.5,
+            "recall": 1.0,
+            "f1-score": 0.6666666666666666,
+            "support": 1.0
+        },
+        "4. Bird": {
+            "precision": 0.5,
+            "recall": 0.5,
+            "f1-score": 0.5,
+            "support": 2.0
+        },
+        "40. I": {
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1-score": 0.6666666666666666,
+            "support": 2.0
+        },
+        "40. Paint": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 1.0
+        },
+        "42. T-Shirt": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 2.0
+        },
+        "44. Shoes": {
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1-score": 0.6666666666666666,
+            "support": 2.0
+        },
+        "44. it": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 1.0
+        },
+        "46. you (plural)": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 2.0
+        },
+        "47. Red": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 2.0
+        },
+        "48. Hello": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 1.0
+        },
+        "5. Cow": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 2.0
+        },
+        "51. Good Morning": {
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1-score": 0.6666666666666666,
+            "support": 2.0
+        },
+        "53. Fan": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 1.0
+        },
+        "54. Black": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 1.0
+        },
+        "54. Cell phone": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 1.0
+        },
+        "55. Thank you": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 1.0
+        },
+        "55. White": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 2.0
+        },
+        "61. Father": {
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1-score": 0.6666666666666666,
+            "support": 2.0
+        },
+        "61. Summer": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 1.0
+        },
+        "64. Fall": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 1.0
+        },
+        "66. Brother": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 2.0
+        },
+        "67. Monday": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 1.0
+        },
+        "77. Boy": {
+            "precision": 0.25,
+            "recall": 0.5,
+            "f1-score": 0.3333333333333333,
+            "support": 2.0
+        },
+        "78. Girl": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 2.0
+        },
+        "78. Year": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 1.0
+        },
+        "78. long": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 1.0
+        },
+        "79. short": {
+            "precision": 0.5,
+            "recall": 0.5,
+            "f1-score": 0.5,
+            "support": 2.0
+        },
+        "83. big large": {
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1-score": 0.6666666666666666,
+            "support": 2.0
+        },
+        "84. Teacher": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 1.0
+        },
+        "84. small little": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 2.0
+        },
+        "86. Time": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 1.0
+        },
+        "87. hot": {
+            "precision": 0.5,
+            "recall": 1.0,
+            "f1-score": 0.6666666666666666,
+            "support": 1.0
+        },
+        "91. Priest": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 1.0
+        },
+        "91. new": {
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1-score": 0.6666666666666666,
+            "support": 2.0
+        },
+        "94. good": {
+            "precision": 0.6666666666666666,
+            "recall": 1.0,
+            "f1-score": 0.8,
+            "support": 2.0
+        },
+        "97. dry": {
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1-score": 0.6666666666666666,
+            "support": 2.0
+        },
+        "accuracy": 0.6753246753246753,
+        "macro avg": {
+            "precision": 0.6849999999999998,
+            "recall": 0.71,
+            "f1-score": 0.6693333333333332,
+            "support": 77.0
+        },
+        "weighted avg": {
+            "precision": 0.6785714285714286,
+            "recall": 0.6753246753246753,
+            "f1-score": 0.6476190476190476,
+            "support": 77.0
+        }
+    },
+    "top_confusions": [
+        {
+            "actual": "5. Cow",
+            "predicted": "28. Window",
+            "count": 2
+        },
+        {
+            "actual": "55. White",
+            "predicted": "47. Red",
+            "count": 2
+        },
+        {
+            "actual": "78. Girl",
+            "predicted": "77. Boy",
+            "count": 2
+        },
+        {
+            "actual": "1. Dog",
+            "predicted": "4. Bird",
+            "count": 1
+        },
+        {
+            "actual": "1. loud",
+            "predicted": "19. House",
+            "count": 1
+        },
+        {
+            "actual": "16. train ticket",
+            "predicted": "2. Death",
+            "count": 1
+        },
+        {
+            "actual": "4. Bird",
+            "predicted": "28. Window",
+            "count": 1
+        },
+        {
+            "actual": "40. I",
+            "predicted": "2. quiet",
+            "count": 1
+        },
+        {
+            "actual": "44. Shoes",
+            "predicted": "79. short",
+            "count": 1
+        },
+        {
+            "actual": "47. Red",
+            "predicted": "55. White",
+            "count": 1
+        },
+        {
+            "actual": "47. Red",
+            "predicted": "77. Boy",
+            "count": 1
+        },
+        {
+            "actual": "48. Hello",
+            "predicted": "37. Hat",
+            "count": 1
+        },
+        {
+            "actual": "51. Good Morning",
+            "predicted": "48. Hello",
+            "count": 1
+        },
+        {
+            "actual": "55. Thank you",
+            "predicted": "3. happy",
+            "count": 1
+        },
+        {
+            "actual": "61. Father",
+            "predicted": "14. Election",
+            "count": 1
+        }
+    ],
+    "test_set_used": false
+}
