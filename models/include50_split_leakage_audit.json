@@ -1,0 +1,19 @@
+{
+    "split_counts": {
+        "train": 675,
+        "validation": 77,
+        "test": 191
+    },
+    "unique_source_videos": 943,
+    "source_video_overlap_count": 0,
+    "source_video_overlaps": {},
+    "unique_sequence_hashes": 943,
+    "exact_sequence_overlap_count": 0,
+    "exact_sequence_overlaps": {},
+    "limitations": [
+        "This audit detects repeated source_video identifiers.",
+        "This audit detects byte-identical extracted feature sequences.",
+        "It does not detect visually similar videos or shared signers.",
+        "It cannot establish signer-independent evaluation."
+    ]
+}
