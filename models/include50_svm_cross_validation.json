@@ -1,0 +1,254 @@
+{
+    "experiment": "5-fold stratified SVM cross-validation",
+    "training_sequences": 675,
+    "number_of_classes": 50,
+    "feature_dimensions": 524,
+    "feature_groups": "pose, left hand, right hand, presence flags",
+    "folds": 5,
+    "random_state": 42,
+    "C_values": [
+        0.01,
+        0.1,
+        0.3,
+        1.0,
+        3.0
+    ],
+    "ranking_metric": "mean_validation_macro_f1",
+    "results": [
+        {
+            "C": 3.0,
+            "folds": [
+                {
+                    "fold": 1,
+                    "train_accuracy": 0.9666666666666667,
+                    "validation_accuracy": 0.7407407407407407,
+                    "train_macro_f1": 0.970359180855662,
+                    "validation_macro_f1": 0.7570793650793649
+                },
+                {
+                    "fold": 2,
+                    "train_accuracy": 0.9925925925925926,
+                    "validation_accuracy": 0.7703703703703704,
+                    "train_macro_f1": 0.9937185185185186,
+                    "validation_macro_f1": 0.7613809523809523
+                },
+                {
+                    "fold": 3,
+                    "train_accuracy": 0.9703703703703703,
+                    "validation_accuracy": 0.7555555555555555,
+                    "train_macro_f1": 0.9731194599229002,
+                    "validation_macro_f1": 0.7494660894660895
+                },
+                {
+                    "fold": 4,
+                    "train_accuracy": 0.9722222222222222,
+                    "validation_accuracy": 0.8296296296296296,
+                    "train_macro_f1": 0.9746861945826757,
+                    "validation_macro_f1": 0.8241587301587302
+                },
+                {
+                    "fold": 5,
+                    "train_accuracy": 0.975925925925926,
+                    "validation_accuracy": 0.762962962962963,
+                    "train_macro_f1": 0.9790528428093646,
+                    "validation_macro_f1": 0.7386248196248195
+                }
+            ],
+            "mean_validation_accuracy": 0.7718518518518518,
+            "std_validation_accuracy": 0.034106264987322485,
+            "mean_validation_macro_f1": 0.7661419913419912,
+            "std_validation_macro_f1": 0.03356345152238257,
+            "mean_train_accuracy": 0.9755555555555556,
+            "mean_train_macro_f1": 0.9781872393378241
+        },
+        {
+            "C": 1.0,
+            "folds": [
+                {
+                    "fold": 1,
+                    "train_accuracy": 0.8592592592592593,
+                    "validation_accuracy": 0.5555555555555556,
+                    "train_macro_f1": 0.8651189203630268,
+                    "validation_macro_f1": 0.5747151737151737
+                },
+                {
+                    "fold": 2,
+                    "train_accuracy": 0.8740740740740741,
+                    "validation_accuracy": 0.6148148148148148,
+                    "train_macro_f1": 0.8801614186955087,
+                    "validation_macro_f1": 0.589095238095238
+                },
+                {
+                    "fold": 3,
+                    "train_accuracy": 0.8574074074074074,
+                    "validation_accuracy": 0.6074074074074074,
+                    "train_macro_f1": 0.8635979307130646,
+                    "validation_macro_f1": 0.6057186147186147
+                },
+                {
+                    "fold": 4,
+                    "train_accuracy": 0.8537037037037037,
+                    "validation_accuracy": 0.6,
+                    "train_macro_f1": 0.8596318238642462,
+                    "validation_macro_f1": 0.5798730158730159
+                },
+                {
+                    "fold": 5,
+                    "train_accuracy": 0.8703703703703703,
+                    "validation_accuracy": 0.6074074074074074,
+                    "train_macro_f1": 0.8761152117555905,
+                    "validation_macro_f1": 0.5939365079365079
+                }
+            ],
+            "mean_validation_accuracy": 0.597037037037037,
+            "std_validation_accuracy": 0.023773046719824,
+            "mean_validation_macro_f1": 0.58866771006771,
+            "std_validation_macro_f1": 0.012152122008705388,
+            "mean_train_accuracy": 0.8629629629629629,
+            "mean_train_macro_f1": 0.8689250610782875
+        },
+        {
+            "C": 0.3,
+            "folds": [
+                {
+                    "fold": 1,
+                    "train_accuracy": 0.4703703703703704,
+                    "validation_accuracy": 0.2518518518518518,
+                    "train_macro_f1": 0.4427814954515765,
+                    "validation_macro_f1": 0.21105490003632418
+                },
+                {
+                    "fold": 2,
+                    "train_accuracy": 0.4185185185185185,
+                    "validation_accuracy": 0.2518518518518518,
+                    "train_macro_f1": 0.3748829426139592,
+                    "validation_macro_f1": 0.16730075414781298
+                },
+                {
+                    "fold": 3,
+                    "train_accuracy": 0.5055555555555555,
+                    "validation_accuracy": 0.3111111111111111,
+                    "train_macro_f1": 0.4884737257472693,
+                    "validation_macro_f1": 0.2783906648906649
+                },
+                {
+                    "fold": 4,
+                    "train_accuracy": 0.3907407407407407,
+                    "validation_accuracy": 0.2962962962962963,
+                    "train_macro_f1": 0.36684088779864105,
+                    "validation_macro_f1": 0.23471635610766042
+                },
+                {
+                    "fold": 5,
+                    "train_accuracy": 0.4981481481481482,
+                    "validation_accuracy": 0.35555555555555557,
+                    "train_macro_f1": 0.47673852869410127,
+                    "validation_macro_f1": 0.3196210685865858
+                }
+            ],
+            "mean_validation_accuracy": 0.29333333333333333,
+            "std_validation_accuracy": 0.04369742578889669,
+            "mean_validation_macro_f1": 0.24221674875380966,
+            "std_validation_macro_f1": 0.059033261578949114,
+            "mean_train_accuracy": 0.45666666666666667,
+            "mean_train_macro_f1": 0.4299435160611095
+        },
+        {
+            "C": 0.01,
+            "folds": [
+                {
+                    "fold": 1,
+                    "train_accuracy": 0.26666666666666666,
+                    "validation_accuracy": 0.16296296296296298,
+                    "train_macro_f1": 0.14946668327976737,
+                    "validation_macro_f1": 0.0784755595281911
+                },
+                {
+                    "fold": 2,
+                    "train_accuracy": 0.31666666666666665,
+                    "validation_accuracy": 0.22962962962962963,
+                    "train_macro_f1": 0.1982052122043313,
+                    "validation_macro_f1": 0.13468766788766787
+                },
+                {
+                    "fold": 3,
+                    "train_accuracy": 0.32592592592592595,
+                    "validation_accuracy": 0.22962962962962963,
+                    "train_macro_f1": 0.19455349255484297,
+                    "validation_macro_f1": 0.14716591933215978
+                },
+                {
+                    "fold": 4,
+                    "train_accuracy": 0.26296296296296295,
+                    "validation_accuracy": 0.2222222222222222,
+                    "train_macro_f1": 0.13453720497788152,
+                    "validation_macro_f1": 0.10754179154179155
+                },
+                {
+                    "fold": 5,
+                    "train_accuracy": 0.3074074074074074,
+                    "validation_accuracy": 0.25925925925925924,
+                    "train_macro_f1": 0.19396670231864163,
+                    "validation_macro_f1": 0.16129017725569447
+                }
+            ],
+            "mean_validation_accuracy": 0.22074074074074074,
+            "std_validation_accuracy": 0.03529223481354546,
+            "mean_validation_macro_f1": 0.12583222310910097,
+            "std_validation_macro_f1": 0.03304544401827517,
+            "mean_train_accuracy": 0.29592592592592587,
+            "mean_train_macro_f1": 0.17414585906709296
+        },
+        {
+            "C": 0.1,
+            "folds": [
+                {
+                    "fold": 1,
+                    "train_accuracy": 0.23148148148148148,
+                    "validation_accuracy": 0.13333333333333333,
+                    "train_macro_f1": 0.11496570462871102,
+                    "validation_macro_f1": 0.05606878371584255
+                },
+                {
+                    "fold": 2,
+                    "train_accuracy": 0.16111111111111112,
+                    "validation_accuracy": 0.0962962962962963,
+                    "train_macro_f1": 0.06578568365596667,
+                    "validation_macro_f1": 0.038936507936507936
+                },
+                {
+                    "fold": 3,
+                    "train_accuracy": 0.13703703703703704,
+                    "validation_accuracy": 0.0962962962962963,
+                    "train_macro_f1": 0.053624815341728166,
+                    "validation_macro_f1": 0.03500937950937951
+                },
+                {
+                    "fold": 4,
+                    "train_accuracy": 0.1925925925925926,
+                    "validation_accuracy": 0.16296296296296298,
+                    "train_macro_f1": 0.07124475227215582,
+                    "validation_macro_f1": 0.058778163357110724
+                },
+                {
+                    "fold": 5,
+                    "train_accuracy": 0.18888888888888888,
+                    "validation_accuracy": 0.15555555555555556,
+                    "train_macro_f1": 0.07921501343246397,
+                    "validation_macro_f1": 0.06161436647643544
+                }
+            ],
+            "mean_validation_accuracy": 0.1288888888888889,
+            "std_validation_accuracy": 0.03168777723882584,
+            "mean_validation_macro_f1": 0.05008144019905523,
+            "std_validation_macro_f1": 0.012205185303441696,
+            "mean_train_accuracy": 0.18222222222222223,
+            "mean_train_macro_f1": 0.07696719386620512
+        }
+    ],
+    "limitations": [
+        "Cross-validation uses random video-level stratification.",
+        "Signer-independent evaluation is not possible because signer IDs are unavailable.",
+        "Fold validation scores are not results from the held-out INCLUDE-50 test split."
+    ]
+}
